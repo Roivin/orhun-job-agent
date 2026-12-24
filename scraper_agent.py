@@ -117,7 +117,23 @@ HAM İLANLAR:
 Çıktı formatı:
 {{ "jobs": [ ... ] }}
 """
-    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={GEMINI_API_KEY}"
+
+    # Önce API anahtarının erişebildiği aktif modelleri listele
+    models_url = f"[https://generativelanguage.googleapis.com/v1beta/models?key=](https://generativelanguage.googleapis.com/v1beta/models?key=){GEMINI_API_KEY}"
+    with urllib.request.urlopen(models_url, timeout=15) as m_resp:
+        models_data = json.loads(m_resp.read().decode("utf-8"))
+
+    available = [
+        m["name"] for m in models_data.get("models", [])
+        if "generateContent" in m.get("supportedGenerationMethods", [])
+    ]
+    model_name = next(
+        (m for m in available if "flash" in m.lower()),
+        available[0] if available else "models/gemini-2.0-flash"
+    )
+    print(f"Kullanılan model: {model_name}")
+
+    endpoint = f"[https://generativelanguage.googleapis.com/v1beta/](https://generativelanguage.googleapis.com/v1beta/){model_name}:generateContent?key={GEMINI_API_KEY}"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.25, "responseMimeType": "application/json"}
@@ -183,12 +199,12 @@ if __name__ == "__main__":
                 if url:
                     seen_keys.add(url)
                 merged.append(j)
-            # Puana göre sırala
             merged.sort(key=lambda x: x.get("score", x.get("match_score", 0)), reverse=True)
             save_jobs(merged[:25])
             print(f"{len(new_jobs)} yeni ilan işlendi ve jobs.json güncellendi.")
         else:
             save_jobs(existing.get("jobs", []))
+            print("Gemini boş liste döndürdü; mevcut ilanlar korundu.")
     except Exception as e:
         print(f"Gemini API hatası: {e}")
         save_jobs(existing.get("jobs", []))
