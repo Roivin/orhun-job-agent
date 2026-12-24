@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Orhun Özgür — İş Takip Ajanı</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-2: #273549;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.14);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --red: #ef4444;
+      --red-soft: rgba(239, 68, 68, 0.14);
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 90px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(15, 23, 42, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 16px;
+    }
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    h1 { font-size: 1.05rem; font-weight: 700; letter-spacing: -0.02em; }
+    .updated { font-size: 0.72rem; color: var(--muted); margin-top: 2px; }
+    .btn-refresh {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 14px 16px;
+    }
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px;
+      text-align: center;
+    }
+    .stat-num { font-size: 1.2rem; font-weight: 700; color: var(--accent); }
+    .stat-lbl { font-size: 0.68rem; color: var(--muted); }
+    .filters {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 12px;
+      scrollbar-width: none;
+    }
+    .filters::-webkit-scrollbar { display: none; }
+    .chip {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .chip.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+    .job-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .job-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      transition: border-color 0.2s ease;
+    }
+    .job-card.status-applied { border-left: 4px solid var(--green); }
+    .job-card.status-saved { border-left: 4px solid var(--amber); }
+    .job-card.status-skipped { opacity: 0.55; }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .job-title { font-size: 0.98rem; font-weight: 700; color: #fff; }
+    .company { font-size: 0.84rem; color: var(--accent); font-weight: 600; margin-top: 2px; }
+    .score {
+      background: var(--green-soft);
+      color: var(--green);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 10px 0;
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+    .tag {
+      background: var(--surface-2);
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .summary-list {
+      margin: 8px 0 12px 18px;
+      font-size: 0.83rem;
+      color: #e2e8f0;
+    }
+    .summary-list li { margin-bottom: 4px; }
+    .details-toggle {
+      width: 100%;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .details-body {
+      display: none;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+    }
+    .job-card.open .details-body { display: block; }
+    .section-box {
+      background: rgba(15, 23, 42, 0.5);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px;
+      margin-bottom: 10px;
+    }
+    .section-title {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+    .red-flag {
+      background: var(--red-soft);
+      border-color: rgba(239, 68, 68, 0.35);
+      color: #fecaca;
+    }
+    .cover-letter-text {
+      white-space: pre-wrap;
+      font-size: 0.8rem;
+      color: #e2e8f0;
+      margin-bottom: 8px;
+    }
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btn {
+      text-align: center;
+      text-decoration: none;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-primary { background: var(--accent); color: #0f172a; }
+    .btn-secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+    .status-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .btn-status {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 8px;
+      padding: 6px;
+      font-size: 0.72rem;
+      cursor: pointer;
+    }
+    .btn-status.active-saved { background: var(--amber-soft); color: var(--amber); border-color: var(--amber); }
+    .btn-status.active-applied { background: var(--green-soft); color: var(--green); border-color: var(--green); }
+    .btn-status.active-skipped { background: var(--red-soft); color: var(--red); border-color: var(--red); }
+
+    @media (min-width: 900px) {
+      .job-list {
+        grid-template-columns: repeat(2, 1fr);
+        align-items: start;
+      }
+      .job-title { font-size: 1.05rem; }
+    }
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #0ea5e9;
+      color: #0f172a;
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 10px 18px;
+      border-radius: 999px;
+      display: none;
+      z-index: 100;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div>
+        <h1>Orhun Özgür — İş Takip Ajanı</h1>
+        <div class="updated" id="lastUpdated">Veri yükleniyor...</div>
+      </div>
+      <button class="btn-refresh" onclick="loadJobs(true)">↻ Yenile</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-num" id="statTotal">0</div>
+        <div class="stat-lbl">Aktif İlan</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="statApplied">0</div>
+        <div class="stat-lbl">Başvuruldu</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="statSaved">0</div>
+        <div class="stat-lbl">Kaydedildi</div>
+      </div>
+    </div>
+
+    <div class="filters" id="filterBar">
+      <button class="chip active" onclick="setFilter('all', this)">Tümü</button>
+      <button class="chip" onclick="setFilter('LinkedIn', this)">LinkedIn</button>
+      <button class="chip" onclick="setFilter('Kariyer.net', this)">Kariyer.net</button>
+      <button class="chip" onclick="setFilter('Uzaktan', this)">Uzaktan</button>
+      <button class="chip" onclick="setFilter('Hibrit', this)">Hibrit</button>
+      <button class="chip" onclick="setFilter('applied', this)">Başvurdum</button>
+      <button class="chip" onclick="setFilter('saved', this)">Kaydettim</button>
+    </div>
+
+    <div class="job-list" id="jobList"></div>
+  </main>
+
+  <div class="toast" id="toast">Önyazı panoya kopyalandı!</div>
+
+  <script>
+    let allJobs = [];
+    let currentFilter = 'all';
+    const STORAGE_KEY = 'orhun_job_statuses_v1';
+
+    function getStatuses() {
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); }
+      catch { return {}; }
+    }
+
+    function setStatus(jobId, status) {
+      const statuses = getStatuses();
+      if (statuses[jobId] === status) delete statuses[jobId];
+      else statuses[jobId] = status;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(statuses));
+      renderJobs();
+    }
+
+    function setFilter(filter, el) {
+      currentFilter = filter;
+      document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+      el.classList.add('active');
+      renderJobs();
+    }
+
+    function toggleCard(btn) {
+      const card = btn.closest('.job-card');
+      card.classList.toggle('open');
+      btn.querySelector('span').textContent = card.classList.contains('open') ? '▲' : '▼';
+    }
+
+    function copyText(text) {
+      navigator.clipboard.writeText(text).then(() => {
+        const t = document.getElementById('toast');
+        t.style.display = 'block';
+        setTimeout(() => t.style.display = 'none', 1800);
+      });
+    }
+
+    function renderJobs() {
+      const statuses = getStatuses();
+      const listEl = document.getElementById('jobList');
+      listEl.innerHTML = '';
+
+      let appliedCount = 0, savedCount = 0;
+      allJobs.forEach(j => {
+        if (statuses[j.id] === 'applied') appliedCount++;
+        if (statuses[j.id] === 'saved') savedCount++;
+      });
+
+      document.getElementById('statTotal').textContent = allJobs.length;
+      document.getElementById('statApplied').textContent = appliedCount;
+      document.getElementById('statSaved').textContent = savedCount;
+
+      const filtered = allJobs.filter(j => {
+        const st = statuses[j.id];
+        if (currentFilter === 'all') return true;
+        if (currentFilter === 'applied') return st === 'applied';
+        if (currentFilter === 'saved') return st === 'saved';
+        return j.source === currentFilter || j.work_model === currentFilter;
+      });
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = '<div style="color:#94a3b8;text-align:center;padding:30px;">Bu filtrede ilan bulunamadı.</div>';
+        return;
+      }
+
+      filtered.forEach(job => {
+        const st = statuses[job.id] || '';
+        const card = document.createElement('div');
+        card.className = `job-card ${st ? 'status-' + st : ''}`;
+        const safeLetter = job.cover_letter.replace(/`/g, "'").replace(/"/g, '&quot;');
+
+        card.innerHTML = `
+          <div class="card-top">
+            <div>
+              <div class="job-title">${job.title}</div>
+              <div class="company">${job.company}</div>
+            </div>
+            <div class="score">%${job.match_score} Uyum</div>
+          </div>
+          <div class="meta">
+            <span class="tag">${job.source}</span>
+            <span class="tag">${job.location}</span>
+            <span class="tag">${job.posted_date}</span>
+          </div>
+          <ul class="summary-list">
+            ${job.summary.map(s => `<li>${s}</li>`).join('')}
+          </ul>
+          <button class="details-toggle" onclick="toggleCard(this)">
+            Firma İstihbaratı, Portföy & Önyazı <span>▼</span>
+          </button>
+          <div class="details-body">
+            <div class="section-box">
+              <div class="section-title">Firma Bilgileri</div>
+              <div><strong>Bilinirlik:</strong> ${job.company_intel.reputation}</div>
+              <div><strong>Sahiplik:</strong> ${job.company_intel.owners}</div>
+              <div><strong>Merkez (HQ):</strong> ${job.company_intel.hq}</div>
+              <div><strong>Maaş Tahmini:</strong> ${job.company_intel.salary_estimate}</div>
+            </div>
+            <div class="section-box">
+              <div class="section-title">Portföy & Ürünler</div>
+              <div>${job.portfolio}</div>
+            </div>
+            ${job.red_flags ? `
+            <div class="section-box red-flag">
+              <div class="section-title" style="color:#fca5a5;">Dikkat Notu</div>
+              <div>${job.red_flags}</div>
+            </div>` : ''}
+            <div class="section-box">
+              <div class="section-title">Kişiye Özel Önyazı</div>
+              <div class="cover-letter-text">${job.cover_letter}</div>
+              <button class="btn btn-secondary" style="width:100%;" onclick='copyText(${JSON.stringify(job.cover_letter)})'>📋 Önyazıyı Kopyala</button>
+            </div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="${job.url}" target="_blank" rel="noopener">İlana Git ↗</a>
+            <button class="btn btn-secondary" onclick='copyText(${JSON.stringify(job.cover_letter)})'>Önyazı Kopyala</button>
+          </div>
+          <div class="status-row">
+            <button class="btn-status ${st === 'saved' ? 'active-saved' : ''}" onclick="setStatus('${job.id}','saved')">★ Kaydet</button>
+            <button class="btn-status ${st === 'applied' ? 'active-applied' : ''}" onclick="setStatus('${job.id}','applied')">✓ Başvurdum</button>
+            <button class="btn-status ${st === 'skipped' ? 'active-skipped' : ''}" onclick="setStatus('${job.id}','skipped')">✕ Pas Geç</button>
+          </div>
+        `;
+        listEl.appendChild(card);
+      });
+    }
+
+    async function loadJobs(force = false) {
+      try {
+        const res = await fetch('./jobs.json' + (force ? '?t=' + Date.now() : ''));
+        const data = await res.json();
+        allJobs = data.jobs || [];
+        document.getElementById('lastUpdated').textContent = 'Son güncelleme: ' + (data.last_updated || '-');
+        renderJobs();
+      } catch (err) {
+        document.getElementById('lastUpdated').textContent = 'Veri yüklenemedi (jobs.json kontrol edin)';
+      }
+    }
+
+    loadJobs();
+  </script>
+</body>
+</html>

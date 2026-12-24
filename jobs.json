@@ -1,0 +1,109 @@
+{
+  "last_updated": "2026-12-24 09:00 TRT",
+  "jobs": [
+    {
+      "id": "job-001",
+      "title": "Klinik Aplikasyon Uzmanı (Görüntüleme / Laboratuvar)",
+      "company": "Mindray Medical Türkiye",
+      "source": "LinkedIn",
+      "location": "İstanbul / Hibrit (Yurt içi seyahatli)",
+      "work_model": "Hibrit",
+      "category": "Aplikasyon Uzmanı, sağlık/medikal",
+      "posted_date": "2026-12-24",
+      "match_score": 96,
+      "url": "https://www.linkedin.com/jobs/",
+      "summary": [
+        "Hastane laboratuvar ve görüntüleme ekiplerine cihaz başı klinik eğitim ve aplikasyon desteği vermek.",
+        "Satış öncesi ürün demolarını ve kongre/fuar teknik sunumlarını yürütmek.",
+        "Global teknik ekiplerle İngilizce teknik dokümantasyon ve arıza koordinasyonu sağlamak."
+      ],
+      "company_intel": {
+        "reputation": "Küresel tıbbi cihaz ve IVD laboratuvar sistemleri alanında dünyanın önde gelen üreticilerinden biri; Türkiye'de güçlü doğrudan operasyon ve distribütör ağına sahip.",
+        "owners": "Mindray Bio-Medical Electronics Co., Ltd. (Halka açık global şirket)",
+        "hq": "Shenzhen, Çin / Türkiye Ofisi: İstanbul (Ataşehir)",
+        "salary_estimate": "Ortalama ~75.000 - 110.000 TL net + prim/araç (sektör tahmini)"
+      },
+      "portfolio": "Hasta izleme/yaşam destek sistemleri, in-vitro diagnostik (IVD) analizörler ve tıbbi görüntüleme (ultrason, radyoloji) sistemleri.",
+      "red_flags": "Yüksek tempolu şehir dışı saha seyahati içerebilir.",
+      "cover_letter": "Merhaba, Biyomedikal Mühendisliği eğitimim, Disera A.Ş.'deki saha servis tecrübemde doğrudan Mindray dahil olmak üzere çeşitli laboratuvar analizörlerinin bakım/onarımını üstlenmiş olmam ve Hasvet/Inosante bünyesinde Mindray, FUJIFILM ve Randox ile uluslararası iş geliştirme/fuar koordinasyonu yürütmem nedeniyle bu pozisyona güçlü bir uyum sağladığımı düşünüyorum. Ayrıca TİTCK STE ve KDE yeterlilik belgelerim ile IELTS C1 İngilizce seviyemle klinik eğitim ve uluslararası ekip iletişiminde hızlı katkı sunabilirim. Detayları görüşmek üzere iletişime geçmenizi rica ederim. Saygılarımla, Orhun Özgür."
+    },
+    {
+      "id": "job-002",
+      "title": "Biyomedikal Ar-Ge Mühendisi (Karar Destek & Dijital Sağlık)",
+      "company": "ASELSAN / Sağlık Teknolojileri Birimi",
+      "source": "Kariyer.net",
+      "location": "Ankara / Tam Zamanlı (Ofis)",
+      "work_model": "Ofis",
+      "category": "Ar-Ge Mühendisi, medikal",
+      "posted_date": "2026-12-24",
+      "match_score": 94,
+      "url": "https://www.kariyer.net/is-ilanlari",
+      "summary": [
+        "Saha ve hastane koşullarına yönelik tıbbi cihaz ve yazılım tabanlı karar destek sistemleri tasarlamak.",
+        "Prototip doğrulama, veri işleme (Python) ve teknik dokümantasyon süreçlerini yürütmek.",
+        "Klinik gereksinimleri mühendislik şartnamelerine dönüştürmek."
+      ],
+      "company_intel": {
+        "reputation": "Türkiye'nin lider savunma elektroniği şirketi; son yıllarda yerli tıbbi cihaz (solunum cihazı, X-ray, taşınabilir tanı sistemleri) Ar-Ge yatırımlarını büyütüyor.",
+        "owners": "Türk Silahlı Kuvvetlerini Güçlendirme Vakfı (TSKGV)",
+        "hq": "Ankara (Macunköy / Akyurt / Gölbaşı)",
+        "salary_estimate": "Ortalama ~90.000 - 135.000 TL net + yan haklar (sektör tahmini)"
+      },
+      "portfolio": "Acil müdahale ve savunma tabanlı sağlık teknolojileri, taşınabilir tıbbi görüntüleme, yaşam destek ve komuta-kontrol entegrasyon sistemleri.",
+      "red_flags": "Güvenlik soruşturması ve yerleşke bazlı tam zamanlı ofis çalışması gerekir.",
+      "cover_letter": "Merhaba, Türk Silahlı Kuvvetleri'nde Biyomedikal Mühendisi Yedek Subay (Asteğmen/Teğmen) olarak Etimesgut Sıhhi İkmal Bakım Merkezi ve Sahra Sıhhiye Okulu'nda görev yaptım. Sahra koşullarına uygun, sunucusuz ve çevrimdışı çalışan 9 farklı karar destek/tarama projesini (özellikle TCCC tabanlı yapay zekâ simülatörü HAMLE, 15.428 ilaçlık çevrimdışı veritabanı İLAÇ REHBERİ ve S-AKVES planlama aracı) bizzat geliştirdim. Biyomedikal donanım ve yazılımı birleştiren Ar-Ge projelerinizde doğrudan katma değer üretmek isterim. Saygılarımla, Orhun Özgür."
+    },
+    {
+      "id": "job-003",
+      "title": "AI / Yapay Zekâ Mühendisi (Sağlık & Klinik Veri)",
+      "company": "Virasoft / Dijital Patoloji",
+      "source": "LinkedIn",
+      "location": "İstanbul / Uzaktan (Remote)",
+      "work_model": "Uzaktan",
+      "category": "AI / Yapay zeka mühendisliği",
+      "posted_date": "2026-12-23",
+      "match_score": 89,
+      "url": "https://www.linkedin.com/jobs/",
+      "summary": [
+        "Klinik ve tıbbi veri setlerini Python ile işleyip standardize etmek.",
+        "Yapay zekâ destekli karar destek ve tarama prototiplerini hekim geri bildirimleriyle iyileştirmek.",
+        "Teknik raporlama ve uluslararası ürün sunumlarına destek olmak."
+      ],
+      "company_intel": {
+        "reputation": "Dijital patoloji ve yapay zekâ destekli kanser tanısı alanında global ölçekte büyüyen Türk sağlık teknolojisi girişimi.",
+        "owners": "Özel girişim (VC destekli)",
+        "hq": "İstanbul / Palo Alto (ABD)",
+        "salary_estimate": "Ortalama ~80.000 - 120.000 TL net (sektör tahmini)"
+      },
+      "portfolio": "Yapay zekâ destekli dijital patoloji yazılımları, görüntü analiz algoritmaları ve tele-patoloji platformları.",
+      "red_flags": "İleri seviye derin öğrenme (PyTorch/CNN) üretim deneyimi sorulabilir.",
+      "cover_letter": "Merhaba, Bilgisayar Mühendisliği altyapısına sahip bir Biyomedikal Mühendisi olarak; Python ile TİTCK verilerinden 15.428 ilaç ve etkileşim kaydı içeren çevrimdışı veritabanı (İLAÇ REHBERİ) ve yapay zekâ destekli gerçek zamanlı vaka simülatörü (HAMLE) gibi sağlık odaklı yazılım ürünleri geliştirdim. Hekim ihtiyaçlarını işlevsel arayüz ve karar destek araçlarına dönüştürme tecrübemle dijital patoloji ve AI çözümlerinize katkı sağlamaktan memnuniyet duyarım. Saygılarımla, Orhun Özgür."
+    },
+    {
+      "id": "job-004",
+      "title": "Uluslararası Sağlık Turizmi & İş Geliştirme Uzmanı",
+      "company": "Memorial Sağlık Grubu",
+      "source": "Kariyer.net",
+      "location": "İzmir / Ofis",
+      "work_model": "Ofis",
+      "category": "Sağlık Turizmi",
+      "posted_date": "2026-12-23",
+      "match_score": 87,
+      "url": "https://www.kariyer.net/is-ilanlari",
+      "summary": [
+        "Yurt dışı hasta ve acente ağlarıyla iletişim, tekliflendirme ve süreç koordinasyonu yürütmek.",
+        "Uluslararası fuar ve iş birliklerinde kurumu temsil etmek.",
+        "Hekim ve hasta arasındaki teknik/medikal çeviri ve operasyonel akışı yönetmek."
+      ],
+      "company_intel": {
+        "reputation": "JCI akreditasyonuna sahip, Türkiye'nin en köklü özel hastane zincirlerinden biri; sağlık turizminde güçlü marka bilinirliğine sahip.",
+        "owners": "Aydın Ailesi / Memorial Sağlık Grubu",
+        "hq": "İstanbul (Şişli)",
+        "salary_estimate": "Ortalama ~55.000 - 80.000 TL net + prim (sektör tahmini)"
+      },
+      "portfolio": "Çok branşlı özel hastaneler, organ nakli, onkoloji, KVC ve uluslararası hasta hizmetleri.",
+      "red_flags": "Farklı saat dilimleri nedeniyle esnek/akşam saatlerinde iletişim gerektirebilir.",
+      "cover_letter": "Merhaba, Biyomedikal Mühendisliği altyapım, IELTS C1 / YDS 82.5 İngilizce ve Japonca (N4) dil yeterliliğim ile Hasvet A.Ş. / Inosante Medikal'deki uluslararası müşteri/üretici görüşmeleri, çeviri ve fuar organizasyonu tecrübemi sağlık turizmi ve iş geliştirme alanına taşımak istiyorum. Tıbbi terminolojiye hâkimiyetim ve operasyonel planlama becerimle uluslararası hasta ve iş ortaklığı süreçlerinize değer katabilirim. Saygılarımla, Orhun Özgür."
+    }
+  ]
+}
