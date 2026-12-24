@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 19:36 TRT",
+  "last_updated": "2026-12-24 19:40 TRT",
   "jobs": [
     {
       "id": "job-001",
@@ -54,56 +54,315 @@
       "cover_letter": "Merhaba, Türk Silahlı Kuvvetleri'nde Biyomedikal Mühendisi Yedek Subay (Asteğmen/Teğmen) olarak Etimesgut Sıhhi İkmal Bakım Merkezi ve Sahra Sıhhiye Okulu'nda görev yaptım. Sahra koşullarına uygun, sunucusuz ve çevrimdışı çalışan 9 farklı karar destek/tarama projesini (özellikle TCCC tabanlı yapay zekâ simülatörü HAMLE, 15.428 ilaçlık çevrimdışı veritabanı İLAÇ REHBERİ ve S-AKVES planlama aracı) bizzat geliştirdim. Biyomedikal donanım ve yazılımı birleştiren Ar-Ge projelerinizde doğrudan katma değer üretmek isterim. Saygılarımla, Orhun Özgür."
     },
     {
-      "id": "job-003",
-      "title": "AI / Yapay Zekâ Mühendisi (Sağlık & Klinik Veri)",
-      "company": "Virasoft / Dijital Patoloji",
-      "source": "LinkedIn",
-      "location": "İstanbul / Uzaktan (Remote)",
-      "work_model": "Uzaktan",
-      "category": "AI / Yapay zeka mühendisliği",
-      "posted_date": "2026-12-23",
-      "match_score": 89,
-      "url": "https://www.linkedin.com/jobs/",
+      "id": "biyomedikal-muhendisi-sorumlu-mudur",
+      "title": "Biyomedikal Mühendisi - Sorumlu Müdür",
+      "company": "Biyomedikal Sektörü İşvereni",
+      "source": "BiyomedikalIK",
+      "location": "",
+      "work_model": "Ofis",
+      "category": "Biyomedikal Mühendisliği",
+      "posted_date": "2026-12-05",
+      "deadline": "",
+      "score": 77,
+      "service": false,
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVE8wZHFZb255WEdXSW1TMU1WeV9ZQ2c0OVJEWVBQd0xVdW4zVG5mT3hmVHNpa0tpOGpMOHQ4b2RlbmUxYXhVZ2pJcEJycHB6Z3BCVXpOclhRWDlzN0VlczEwZzEtT3c3Vld1T1JHTFhHdEM1ekZfWDdBTVNIa2EtXzh2WEw?oc=5",
       "summary": [
-        "Klinik ve tıbbi veri setlerini Python ile işleyip standardize etmek.",
-        "Yapay zekâ destekli karar destek ve tarama prototiplerini hekim geri bildirimleriyle iyileştirmek.",
-        "Teknik raporlama ve uluslararası ürün sunumlarına destek olmak."
+        "Tıbbi cihaz mevzuatına uygun teknik ve idari süreçlerin yürütülmesi.",
+        "Sorumlu müdürlük kapsamında ürün güvenliği, kayıt ve denetim operasyonlarının takibi."
+      ],
+      "have": [
+        "Biyomedikal Mühendisliği lisans derecesi",
+        "TİTCK / TCESİS STE ve KDE yeterlilik belgeleri",
+        "Tıbbi cihaz yönetmelikleri ve kalite dokümantasyonu bilgisi",
+        "İleri düzey İngilizce (IELTS C1)"
+      ],
+      "missing": [
+        "Sorumlu müdür olarak fiili imza yetkisi tescili süresi"
+      ],
+      "check": [
+        "Çalışma yapılacak il ve ruhsat devri/tescili şartları",
+        "Firmanın faaliyet gösterdiği tıbbi cihaz ürün grupları"
       ],
       "company_intel": {
-        "reputation": "Dijital patoloji ve yapay zekâ destekli kanser tanısı alanında global ölçekte büyüyen Türk sağlık teknolojisi girişimi.",
-        "owners": "Özel girişim (VC destekli)",
-        "hq": "İstanbul / Palo Alto (ABD)",
-        "salary_estimate": "Ortalama ~80.000 - 120.000 TL net (sektör tahmini)"
+        "reputation": "",
+        "owners": "",
+        "hq": "",
+        "salary_estimate": ""
       },
-      "portfolio": "Yapay zekâ destekli dijital patoloji yazılımları, görüntü analiz algoritmaları ve tele-patoloji platformları.",
-      "red_flags": "İleri seviye derin öğrenme (PyTorch/CNN) üretim deneyimi sorulabilir.",
-      "cover_letter": "Merhaba, Bilgisayar Mühendisliği altyapısına sahip bir Biyomedikal Mühendisi olarak; Python ile TİTCK verilerinden 15.428 ilaç ve etkileşim kaydı içeren çevrimdışı veritabanı (İLAÇ REHBERİ) ve yapay zekâ destekli gerçek zamanlı vaka simülatörü (HAMLE) gibi sağlık odaklı yazılım ürünleri geliştirdim. Hekim ihtiyaçlarını işlevsel arayüz ve karar destek araçlarına dönüştürme tecrübemle dijital patoloji ve AI çözümlerinize katkı sağlamaktan memnuniyet duyarım. Saygılarımla, Orhun Özgür."
+      "portfolio": "https://github.com/orhunozgur",
+      "letter": "Sayın Yetkili,\n\nİzmir Demokrasi Üniversitesi Biyomedikal Mühendisliği mezunuyum. TİTCK ve TCESİS onaylı Sorumlu Müdür (STE) ve Klinik Destek Elemanı (KDE) yeterlilik belgelerimle, medikal sektördeki yasal mevzuat gerekliliklerine ve ürün güvenliği standartlarına tam hakimiyet sahibiyim. \n\nKariyerim boyunca tıbbi cihazların operasyonel koordinasyonu, envanter yönetimi ve teknik raporlama süreçlerini başarıyla yürüttüm. Uluslararası medikal distribütörlük bünyesinde yabancı üreticilerle sürdürdüğüm iş birlikleri sayesinde hem regülasyon uyumunda hem de satış sonrası teknik koordinasyonda etkin rol aldım. İleri düzey İngilizce yetkinliğim ve analitik yaklaşımımla kurumunuzun idari ve yasal sorumluluklarını eksiksiz yönetebilirim.\n\nMevzuat uyumu, kalite süreçleri ve teknik denetimlerde ekibinize değer katmaya hazırım. Şirketinizin Sorumlu Müdür pozisyonu için deneyim ve yetkinliklerimi paylaşabileceğim bir görüşme fırsatı sunmanızı dilerim.\n\nSaygılarımla,\nOrhun Özgür"
     },
     {
-      "id": "job-004",
-      "title": "Uluslararası Sağlık Turizmi & İş Geliştirme Uzmanı",
-      "company": "Memorial Sağlık Grubu",
-      "source": "Kariyer.net",
-      "location": "İzmir / Ofis",
+      "id": "medibim-medikal-bilisim-kalibrasyon",
+      "title": "Medikal Bilişim ve Kalibrasyon Uzmanı",
+      "company": "MEDİBİM MEDİKAL BİLİŞİM KALİBRASYON TEK SAN TİC LTD. ŞTİ.",
+      "source": "BiyomedikalIK",
+      "location": "",
       "work_model": "Ofis",
-      "category": "Sağlık Turizmi",
-      "posted_date": "2026-12-23",
-      "match_score": 87,
-      "url": "https://www.kariyer.net/is-ilanlari",
+      "category": "Medikal Bilişim",
+      "posted_date": "2026-04-15",
+      "deadline": "",
+      "score": 74,
+      "service": false,
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQlRPYTNFLTFJRlpiMHFmVGE0SkViaFNleDVHT0pRY3pDRTRVZTdHRGRYMHBtLVJtSVNnc3FjaDJtVk5WS2NTTGhDbG8wZDh2aUVXWjROZWIxUmVIekw1clN6a2FTclZNN0l1alBRam5sZVpBV0NmZzVBODV3cndjQXUtb2tTakd0TzdYNGhRSktyRzAyTU93Z0lzc1o3LWNFMU5USWs2VmNEMmRhRGpjUEs0c1ptYkEtSV91UlZwcEE2enZsamtkdlZBQ3liOUFzTVpycS1xbTczQThBX1hCcGFMekJIQXU4Q1pWekNUXzJVRHVYMXNqRE1md1JqTXM?oc=5",
       "summary": [
-        "Yurt dışı hasta ve acente ağlarıyla iletişim, tekliflendirme ve süreç koordinasyonu yürütmek.",
-        "Uluslararası fuar ve iş birliklerinde kurumu temsil etmek.",
-        "Hekim ve hasta arasındaki teknik/medikal çeviri ve operasyonel akışı yönetmek."
+        "Biyomedikal cihazların test, kontrol ve kalibrasyon süreçlerinin idaresi.",
+        "Sağlık bilişimi ve cihaz takip yazılımlarının entegrasyonu ve teknik veri analizi."
+      ],
+      "have": [
+        "Biyomedikal Mühendisliği eğitimi",
+        "Python ve MATLAB ile veri analizi ve karar destek araçları geliştirme",
+        "Biyomedikal kalibrasyon ve test süreçleri bilgisi",
+        "Klinik envanter ve cihaz takip sistemi deneyimi"
+      ],
+      "missing": [
+        "Özel kalibrasyon laboratuvarı akreditasyon (TÜRKAK vb.) başdenetçi sertifikası"
+      ],
+      "check": [
+        "Yazılım/bilişim tarafındaki geliştirme sorumluluklarının kapsamı",
+        "Çalışma lokasyonu ve seyahat gereksinimleri"
       ],
       "company_intel": {
-        "reputation": "JCI akreditasyonuna sahip, Türkiye'nin en köklü özel hastane zincirlerinden biri; sağlık turizminde güçlü marka bilinirliğine sahip.",
-        "owners": "Aydın Ailesi / Memorial Sağlık Grubu",
-        "hq": "İstanbul (Şişli)",
-        "salary_estimate": "Ortalama ~55.000 - 80.000 TL net + prim (sektör tahmini)"
+        "reputation": "Medikal metroloji ve biyomedikal bilişim çözümlerinde köklü sektör oyuncusu",
+        "owners": "",
+        "hq": "İzmir",
+        "salary_estimate": ""
       },
-      "portfolio": "Çok branşlı özel hastaneler, organ nakli, onkoloji, KVC ve uluslararası hasta hizmetleri.",
-      "red_flags": "Farklı saat dilimleri nedeniyle esnek/akşam saatlerinde iletişim gerektirebilir.",
-      "cover_letter": "Merhaba, Biyomedikal Mühendisliği altyapım, IELTS C1 / YDS 82.5 İngilizce ve Japonca (N4) dil yeterliliğim ile Hasvet A.Ş. / Inosante Medikal'deki uluslararası müşteri/üretici görüşmeleri, çeviri ve fuar organizasyonu tecrübemi sağlık turizmi ve iş geliştirme alanına taşımak istiyorum. Tıbbi terminolojiye hâkimiyetim ve operasyonel planlama becerimle uluslararası hasta ve iş ortaklığı süreçlerinize değer katabilirim. Saygılarımla, Orhun Özgür."
+      "portfolio": "https://github.com/orhunozgur",
+      "letter": "Sayın Yetkili,\n\nİzmir Demokrasi Üniversitesi Biyomedikal Mühendisliği lisans eğitimimin ardından, medikal metroloji ve sağlık bilişimi kesişiminde somut projeler geliştirdim. Tıbbi cihazların periyodik kalibrasyon ve performans doğrulama süreçlerini yönetmenin yanı sıra, klinik verimliliği artıran Python tabanlı çevrimdışı karar destek ve takip yazılımları tasarladım.\n\nAnalitik düşünme altyapım, laboratuvar analizörleri ve klinik envanter yönetimi konusundaki saha tecrübemle birleşerek teknik veri analizinde hız sağlamaktadır. Yazılım geliştirme yetkinliklerimi biyomedikal metroloji standartlarıyla harmanlayarak, MEDİBİM bünyesindeki bilişim sistemlerinin ve kalibrasyon protokollerinin daha verimli yürütülmesine katkıda bulunmayı hedefliyorum.\n\nİleri seviyedeki teknik dokümantasyon ve yabancı dil bilgimle, kurumunuzun yenilikçi vizyonunu desteklemekten memnuniyet duyarım. Rolün detaylarını değerlendirebileceğimiz bir mülakat gerçekleştirmeyi temenni ederim.\n\nSaygılarımla,\nOrhun Özgür"
+    },
+    {
+      "id": "skopi-medikal-dis-ticaret-uzmani",
+      "title": "İthalat İhracat ve Dış Ticaret Uzmanı",
+      "company": "SKOPİ MEDİKAL MALZEMELERİ İTHALAT İHRACAT VE DIŞ TİCARET LTD.ŞTİ.",
+      "source": "BiyomedikalIK",
+      "location": "",
+      "work_model": "Ofis",
+      "category": "İş Geliştirme",
+      "posted_date": "2026-01-09",
+      "deadline": "",
+      "score": 72,
+      "service": false,
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSEJPcUVaUC1OX3dzRE1kSzZGZEFhaWtzVDJoVkttRFJGSWxWRDlwRUVHcU5rdWg3eklWMUFnOThWWDVha2tDUGN1dFVHM0N4OFFUWmNJM0ZSd3pNVmNhSU5zYnpZdk10S1NtZnUxOWJRb1RZVXNCcmc2bUFOVTV1Wm1GWUlJdnFfU1U0R1ZuNzlSaG5wTE5TcmJoc2Y3NUlxc0NSZ1FfSlV3eHNtWUpFOFVPVnhQU3VoUGhNRDdBaWJ1aUxUQ2JEVWp1eHhLNDFOVUUyX2FKTG1RVjY5OS1XTGtQaFotdE1UR2dWemdEQi1rUHJJRWpJSi1sa3I?oc=5",
+      "summary": [
+        "Tıbbi malzeme ve cihazların uluslararası ithalat, ihracat ve tedarik süreçlerinin yönetimi.",
+        "Yurtdışı üretici ve tedarikçilerle operasyonel koordinasyon ve pazar araştırması."
+      ],
+      "have": [
+        "İleri düzey İngilizce (IELTS C1) ve Japonca (N4)",
+        "Global üreticilerle (FUJIFILM, Mindray vb.) iş ilişkileri ve yazışma deneyimi",
+        "MRP, talep tahmini ve ithalat dokümantasyonu bilgisi",
+        "Biyomedikal Mühendisliği altyapısı ile medikal ürün bilgisi"
+      ],
+      "missing": [
+        "Gümrük beyanname ve akreditif süreçlerinde doğrudan operasyon sorumluluğu"
+      ],
+      "check": [
+        "Ofis lokasyonu ve yurt dışı fuar katılım sıklığı",
+        "Hedef pazar ve ürün portföyü odağı"
+      ],
+      "company_intel": {
+        "reputation": "Tıbbi sarf ve medikal malzeme tedarikinde faaliyet gösteren dış ticaret firması",
+        "owners": "",
+        "hq": "",
+        "salary_estimate": ""
+      },
+      "portfolio": "https://github.com/orhunozgur",
+      "letter": "Sayın Yetkili,\n\nBiyomedikal Mühendisliği lisans eğitimimi, medikal sektördeki uluslararası iş geliştirme ve tedarik zinciri tecrübemle birleştirdim. Küresel ölçekteki tıbbi cihaz üreticileriyle yürütülen operasyonel süreçlerde; sözleşme takibi, ürün tedariki, talep tahmini (forecast) ve teknik çeviriler konularında doğrudan sorumluluk aldım.\n\nİleri seviyedeki İngilizce (IELTS C1) bilgim ve Japonca yetkinliğim, yurtdışı iş ortaklarıyla kesintisiz ve güvenilir bir iletişim kurmamı sağlamaktadır. Medikal terminolojiye ve ürün spesifikasyonlarına mühendislik düzeyinde hakim olmam, ithalat ve ihracat süreçlerinde teknik riskleri en aza indirgemektedir. Skopi Medikal'in uluslararası ticaret hacmini ve tedarikçi ağını genişletme hedeflerine güçlü bir katkı sunacağıma inanıyorum.\n\nKurumunuz bünyesinde üstlenebileceğim sorumlulukları detaylandırmak adına sizinle bir araya gelmekten memnuniyet duyarım.\n\nSaygılarımla,\nOrhun Özgür"
+    },
+    {
+      "id": "biyomedikal-sorumlusu",
+      "title": "Biyomedikal Sorumlusu",
+      "company": "Sağlık Kuruluşu / Medikal Firma",
+      "source": "BiyomedikalIK",
+      "location": "",
+      "work_model": "Ofis",
+      "category": "Biyomedikal Mühendisliği",
+      "posted_date": "2026-02-19",
+      "deadline": "",
+      "score": 68,
+      "service": false,
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EcF9SeUdRbGE1X01SQVQzYXVsTlIwYnhoZ2FtaU9FanVzWVN0SW9GUGZoRlZVRk44OWhLX3dGTEktY0FyQ1h1SGxwNThTU1lFMTJoZUVYNUE?oc=5",
+      "summary": [
+        "Biyomedikal cihaz parkının bakım, kalibrasyon ve sözleşme süreçlerinin koordinasyonu.",
+        "Teknik servis takibi ve klinik birimlerin teknik ihtiyaçlarının yönetimi."
+      ],
+      "have": [
+        "Biyomedikal Mühendisi lisans derecesi",
+        "Tıbbi cihaz bakım/kalibrasyon süreçleri koordinasyon deneyimi",
+        "TİTCK STE ve KDE belgeleri",
+        "Hastane klinik ortamı ve laboratuvar cihazları bilgisi"
+      ],
+      "missing": [
+        "Kapsamlı hastane cihaz envanteri yönetiminde 3+ yıl şeflik/yöneticilik tecrübesi"
+      ],
+      "check": [
+        "Pozisyonun özel hastane mi yoksa medikal firma sorumluluğu mu olduğu",
+        "Lokasyon ve nöbet/icap gereklilikleri"
+      ],
+      "company_intel": {
+        "reputation": "",
+        "owners": "",
+        "hq": "",
+        "salary_estimate": ""
+      },
+      "portfolio": "",
+      "letter": ""
+    },
+    {
+      "id": "delta-trade-company-saglik",
+      "title": "Biyomedikal Ürün ve Satış Destek Mühendisi",
+      "company": "DELTA TRADE COMPANY SAĞLIK A.Ş",
+      "source": "BiyomedikalIK",
+      "location": "",
+      "work_model": "Ofis",
+      "category": "Klinik Satış",
+      "posted_date": "2026-01-05",
+      "deadline": "",
+      "score": 65,
+      "service": false,
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeWotRjZBc3BneEVqcHhfdEhtZWFpcnByVTdmTVBhVHNjOTNacWE1ZVEzd1NSV2VQaWV0dndHNG1taXFIeHdPT2JxQnE5RkI5dzV6WlJ6eTY4RFQ3TExhUEVWQjl1c1lQTUVHcHpmR2tYZy1SOEJSOWJFSVdVWlVZVEtnVDRkeThBZ0R3U19NTndTbnZp?oc=5",
+      "summary": [
+        "Sağlık alanında distribütörlüğü yürütülen sistemlerin tanıtımı ve teknik desteği.",
+        "Klinik ürün demo çalışmaları ve anahtar müşteri ilişkilerinin koordinasyonu."
+      ],
+      "have": [
+        "Biyomedikal Mühendisliği lisansı",
+        "Uluslararası medikal markalarla çalışma deneyimi",
+        "İleri düzey İngilizce sunum ve koordinasyon kabiliyeti",
+        "KDE sertifikasyonu"
+      ],
+      "missing": [
+        "İhale ve doğrudan kamu satış süreçlerinde saha tecrübesi"
+      ],
+      "check": [
+        "Firma merkezinin ve açık pozisyonun hangi ilde bulunduğu",
+        "Sorumlu olunacak tıbbi cihaz branşı"
+      ],
+      "company_intel": {
+        "reputation": "Tıbbi cihaz ve sağlık projelerinde faaliyet gösteren distribütör firma",
+        "owners": "",
+        "hq": "Ankara",
+        "salary_estimate": ""
+      },
+      "portfolio": "",
+      "letter": ""
+    },
+    {
+      "id": "akel-tibbi-cihaz-muhendis",
+      "title": "Biyomedikal / Klinik Destek Mühendisi",
+      "company": "AKEL TIBBI CİHAZ A.Ş",
+      "source": "BiyomedikalIK",
+      "location": "",
+      "work_model": "Ofis",
+      "category": "Klinik Destek",
+      "posted_date": "2026-02-23",
+      "deadline": "",
+      "score": 61,
+      "service": false,
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQclRjZ19BRWtMWEVsZnlDdFBnVFd0Qzl4UjJ6ZGJiZl9SdGhDd2gwZ0hEbXdpSEdfWlNUakdualZBV2JfSVZzYlplaXhHVXE5cEV2bS0zOEFabzh3Mi1CYmJPeFVySm1hOU8xS0VqNy1NWkpBbjhUcExzMkdVZmk1elpYYnU?oc=5",
+      "summary": [
+        "Tıbbi cihaz portföyünün klinik tanıtımı, aplikasyon ve müşteri desteği.",
+        "Satış sonrası klinik eğitim ve teknik koordinasyon faaliyetleri."
+      ],
+      "have": [
+        "Biyomedikal Mühendisliği eğitimi",
+        "Klinik destek elemanı (KDE) belgesi",
+        "Laboratuvar ve görüntüleme cihazlarına aşinalık",
+        "Güçlü iletişim ve teknik sunum yeteneği"
+      ],
+      "missing": [
+        "Belirli spesifik cerrahi branşlarda vaka desteği tecrübesi"
+      ],
+      "check": [
+        "Açık pozisyonun lokasyonu ve seyahat oranı",
+        "Firma ürün ailesinin cerrahi mi tanısal mı olduğu"
+      ],
+      "company_intel": {
+        "reputation": "Tıbbi cihaz satış ve teknik destek alanında hizmet veren medikal kuruluş",
+        "owners": "",
+        "hq": "",
+        "salary_estimate": ""
+      },
+      "portfolio": "",
+      "letter": ""
+    },
+    {
+      "id": "ozel-medikal-tibbi-cihaz",
+      "title": "Medikal Ürün ve Satış Destek Uzmanı",
+      "company": "Özel Medikal Tıbbi Cihaz San. Ve Tic. Ltd. Şti.",
+      "source": "BiyomedikalIK",
+      "location": "",
+      "work_model": "Ofis",
+      "category": "Ürün Uzmanlığı",
+      "posted_date": "2026-01-25",
+      "deadline": "",
+      "score": 59,
+      "service": false,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbTBhRGxRZjYtNGZISkRuaU5fNWs1b0lQZGJZcFZjQkU5TUxJbXZoX1dzWkpWTDdSczZiVlZtNDk4WHkzUkhPNk5EWjRlUFJyX0c5TzZXZF83LUtmWFprSFE5R2dnOGRjQlRkN1dQTTJxX2wxdnJWM1oxZExiMnM3WnRKa0FpaWVWejBJRWFnblIzUUxKMENKQzlMM0pENkJLLWVJU25CendFWXJxM0Y0LXZBMnN5RDkwVkdVLQ?oc=5",
+      "summary": [
+        "Tıbbi cihaz ve medikal sarf malzemelerin tanıtım ve pazarlama süreçleri.",
+        "Sağlık profesyonellerine yönelik ürün teknik bilgilendirmesi ve müşteri ilişkileri."
+      ],
+      "have": [
+        "Biyomedikal Mühendisliği diploması",
+        "TİTCK KDE belgesi",
+        "Kurumsal temsil ve sunum becerisi",
+        "Yazılı ve sözlü İngilizce yetkinliği"
+      ],
+      "missing": [
+        "Bölgesel bayi ağı yönetimi tecrübesi"
+      ],
+      "check": [
+        "Görev tanımının ağırlıklı olarak ofis mi yoksa saha satışı mı olduğu",
+        "Faaliyet ili"
+      ],
+      "company_intel": {
+        "reputation": "Yerel ve bölgesel medikal tedarikçi",
+        "owners": "",
+        "hq": "",
+        "salary_estimate": ""
+      },
+      "portfolio": "",
+      "letter": ""
+    },
+    {
+      "id": "turkmet-kalibrasyon-uzmani",
+      "title": "Kalibrasyon ve Test Mühendisi",
+      "company": "TURKMET TEST VE KALİBRASYON",
+      "source": "BiyomedikalIK",
+      "location": "",
+      "work_model": "Ofis",
+      "category": "Teknik Servis",
+      "posted_date": "2026-02-15",
+      "deadline": "",
+      "score": 45,
+      "service": true,
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTlBzdGxWdGJJX2FBVkREdy1uX3VyQzZud2tPZEJRU0swTDdHeURLamFTZHVaZXRIOGlacEFtYS1faTkwRWs5ZnlybzdYcmRXT3FKTzBweWhQMlhFZDZMX1NxZjYtMmlGeHFBRjhyQ00wcjlyQjFPWmtlVzlSaktXX3hOQTZ3X3c?oc=5",
+      "summary": [
+        "Hastanelerde ve laboratuvarlarda medikal cihazların test ve metrolojik kalibrasyonu.",
+        "Test raporlarının hazırlanması, cihaz etiketleme ve periyodik ölçüm takibi."
+      ],
+      "have": [
+        "Biyomedikal Mühendisliği lisansı",
+        "Tıbbi cihaz bakım, onarım ve kalibrasyon saha deneyimi",
+        "Kalibrasyon analizörleri ve ölçüm protokolleri bilgisi"
+      ],
+      "missing": [
+        "TÜRKAK ISO/IEC 17025 kalibrasyon eğitim sertifikası"
+      ],
+      "check": [
+        "Saha kalibrasyon operasyonları için yoğun seyahat sıklığı",
+        "Şirket merkez lokasyonu"
+      ],
+      "company_intel": {
+        "reputation": "Test, muayene ve metroloji hizmetleri sunan akredite kuruluş",
+        "owners": "",
+        "hq": "",
+        "salary_estimate": ""
+      },
+      "portfolio": "",
+      "letter": ""
     }
   ]
 }
