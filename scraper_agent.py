@@ -119,18 +119,20 @@ HAM İLANLAR:
 {{ "jobs": [ ... ] }}
 """
 
-    # Önce API anahtarının erişebildiği aktif modelleri listele
     models_url = "https://" + API_HOST + "/v1beta/models?key=" + GEMINI_API_KEY
     with urllib.request.urlopen(models_url, timeout=15) as m_resp:
         models_data = json.loads(m_resp.read().decode("utf-8"))
 
+    blocked = ("tts", "audio", "image", "imagen", "vision", "embedding", "live", "aqa", "robotics")
     available = [
         m["name"] for m in models_data.get("models", [])
         if "generateContent" in m.get("supportedGenerationMethods", [])
+        and not any(b in m["name"].lower() for b in blocked)
     ]
+
     model_name = next(
-        (m for m in available if "flash" in m.lower()),
-        available[0] if available else "models/gemini-2.0-flash"
+        (m for m in available if "gemini-2.5-flash" in m.lower() or "gemini-2.0-flash" in m.lower()),
+        next((m for m in available if "flash" in m.lower()), available[0] if available else "models/gemini-2.0-flash")
     )
     print(f"Kullanılan model: {model_name}")
 
