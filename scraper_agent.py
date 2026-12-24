@@ -3,6 +3,7 @@ import os
 import datetime
 import urllib.request
 import urllib.parse
+import urllib.error
 import xml.etree.ElementTree as ET
 import re
 
@@ -130,31 +131,48 @@ HAM İLANLAR:
         and not any(b in m["name"].lower() for b in blocked)
     ]
 
-    model_name = next(
-        (m for m in available if "gemini-2.5-flash" in m.lower() or "gemini-2.0-flash" in m.lower()),
-        next((m for m in available if "flash" in m.lower()), available[0] if available else "models/gemini-2.0-flash")
-    )
-    print(f"Kullanılan model: {model_name}")
+    # Flash modellerini öne al, diğer uygun metin modellerini arkaya ekle
+    candidates = [m for m in available if "flash" in m.lower()] + [m for m in available if "flash" not in m.lower()]
+    if not candidates:
+        candidates = ["models/gemini-2.0-flash", "models/gemini-1.5-flash"]
 
-    endpoint = "https://" + API_HOST + "/v1beta/" + model_name + ":generateContent?key=" + GEMINI_API_KEY
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.25, "responseMimeType": "application/json"}
     }
     data = json.dumps(payload).encode("utf-8")
-    req = urllib.request.Request(
-        endpoint,
-        data=data,
-        headers={"Content-Type": "application/json"},
-        method="POST"
-    )
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        result = json.loads(resp.read().decode("utf-8"))
 
-    text = result["candidates"][0]["content"]["parts"][0]["text"].strip()
-    text = re.sub(r"^```json\s*|\s*```$", "", text, flags=re.MULTILINE).strip()
-    parsed = json.loads(text)
-    return parsed.get("jobs", [])
+    last_err = None
+    for model_name in candidates:
+        print(f"Denenen model: {model_name}")
+        endpoint = "https://" + API_HOST + "/v1beta/" + model_name + ":generateContent?key=" + GEMINI_API_KEY
+        req = urllib.request.Request(
+            endpoint,
+            data=data,
+            headers={"Content-Type": "application/json"},
+            method="POST"
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                result = json.loads(resp.read().decode("utf-8"))
+            text = result["candidates"][0]["content"]["parts"][0]["text"].strip()
+            text = re.sub(r"^```json\s*|\s*```$", "", text, flags=re.MULTILINE).strip()
+            parsed = json.loads(text)
+            print(f"Başarılı model: {model_name}")
+            return parsed.get("jobs", [])
+        except urllib.error.HTTPError as e:
+            err_body = ""
+            try:
+                err_body = e.read().decode("utf-8")[:200]
+            except Exception:
+                pass
+            print(f"Model başarısız ({model_name}): HTTP {e.code} {err_body}")
+            last_err = e
+        except Exception as e:
+            print(f"Model başarısız ({model_name}): {e}")
+            last_err = e
+
+    raise RuntimeError(f"Hiçbir Gemini modeli yanıt vermedi. Son hata: {last_err}")
 
 def load_existing():
     try:
