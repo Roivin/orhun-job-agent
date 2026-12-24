@@ -9,37 +9,30 @@ import re
 GEMINI_API_KEY = os.environ.get("LLM_API_KEY", "").strip()
 
 PROFILE_SUMMARY = """
-Aday: Orhun Özgür (27), İzmir Karşıyaka (Ankara ve Samsun görev/saha tecrübesi var).
+Aday: Orhun Özgür (27), İzmir Karşıyaka (Ankara ve Antalya deneyimi var).
 Eğitim: İzmir Demokrasi Üniversitesi Biyomedikal Mühendisliği (2019-2023).
 Diller: İngilizce (IELTS C1, YDS 82.5), Japonca (N4), Almanca (Temel).
 Belgeler: TCESİS / TİTCK STE ve KDE yeterlilik belgeleri, TMMOB EMO İzmir Şubesi üyesi.
 Deneyim:
-- TSK Yedek Subay (Asteğmen/Teğmen, Şub 2026 - Oca 2027): Etimesgut Sıhhi İkmal Bakım Merkezi (bakım/onarım/kalibrasyon) ve Sahra Sıhhiye Okulu (çevrimdışı karar destek yazılımları, Python veri işleme, 3B prototip, teknik raporlar).
-- Hasvet A.Ş. / Inosante Medikal (2024-2025, Antalya): İş Geliştirme Uzm. Yrd. & Yönetici Asistanı (FUJIFILM, Randox, Mindray ile uluslararası ilişkiler, fuar/kongre, çeviri, MRP).
-- Disera A.Ş. (2023-2024, İzmir): Saha Servis Mühendisi (MedicalPoint Hastanesi merkez laboratuvarı: Abbott, Mindray, Goldsite, Dirui, Meihua).
-- Medicana Hastanesi (2021): Stajyer Biyomedikal Mühendisi.
-Öne Çıkan Projeler:
-- HAMLE (TCCC tabanlı, AI destekli vaka simülatörü)
-- İLAÇ REHBERİ (Python ile 15.428 ilaç, 3.351 etken madde, 133 hastalık, 1.184 etkileşim çifti çevrimdışı veritabanı)
-- HEYET REHBERİ, ODAK, EKO, S-AKVES, TORK, ZİNDELİK BATARYASI, SAHA MEDİK.
-Hedef Pozisyonlar:
-1. Biyomedikal Mühendisi (tüm Türkiye)
-2. Aplikasyon Uzmanı, sağlık/medikal
-3. Ar-Ge Mühendisi, medikal
-4. Ürün Uzmanı / Klinik Satış, medikal
-5. Sağlık Turizmi
-6. AI / Yapay zeka mühendisliği
+- Biyomedikal Mühendisi (2026-2027): Tıbbi cihaz bakım, onarım, kalibrasyon koordinasyonu; çevrimdışı çalışan Python tabanlı karar destek, tarama ve eğitim yazılımları geliştirme; 3B modelleme/baskı ile prototipleme ve teknik raporlama.
+- Hasvet A.Ş. / Inosante Medikal (2024-2025, Antalya): İş Geliştirme Uzm. Yrd. & Yönetici Asistanı (FUJIFILM, Randox, Mindray ile uluslararası ilişkiler, fuar/kongre organizasyonu, İngilizce-Türkçe çeviri, satış sonrası koordinasyon, MRP/forecast).
+- Disera A.Ş. (2023-2024, İzmir): Saha Servis Mühendisi (laboratuvar analizörleri bakım/onarım/envanter).
+- Medicana Hastanesi (2021, İzmir): Stajyer Biyomedikal Mühendisi.
+Teknik Yetkinlikler: Python, C++, MATLAB, JavaScript, HTML/CSS, Excel, AutoCAD, SketchUp, DaVinci Resolve, yapay zekâ destekli geliştirme.
+Hedef Roller: Aplikasyon uzmanı, ürün uzmanı, klinik satış/destek, Ar-Ge mühendisi (medikal), iş geliştirme (medikal), biyomedikal mühendisi, sağlık turizmi, yapay zekâ mühendisliği.
+Öncelikli Şehirler: İzmir, Antalya, Ankara; sonra Uzaktan ve tüm Türkiye.
 """
 
 SEARCH_QUERIES = [
-    'site:linkedin.com/jobs ("Biyomedikal Mühendisi" OR "Biomedical Engineer") Türkiye',
-    'site:linkedin.com/jobs ("Aplikasyon Uzmanı" OR "Application Specialist") medikal OR sağlık',
-    'site:linkedin.com/jobs ("Ar-Ge" OR "Yapay Zeka" OR "AI") (medikal OR sağlık) Türkiye',
-    'site:kariyer.net ("Biyomedikal" OR "Aplikasyon Uzmanı" OR "Klinik Destek")',
-    'site:kariyer.net ("Sağlık Turizmi" OR "Ürün Uzmanı") medikal'
+    'site:freehire.me ("ürün uzmanı" OR "aplikasyon uzmanı" OR "biyomedikal") medikal',
+    'site:biyomedikalik.com ("biyomedikal" OR "aplikasyon" OR "ürün uzmanı")',
+    'site:kariyer.net ("biyomedikal mühendisi" OR "aplikasyon uzmanı" OR "ürün uzmanı") medikal',
+    'site:kariyer.net ("sağlık turizmi" OR "klinik satış" OR "iş geliştirme") medikal',
+    'site:linkedin.com/jobs ("Biyomedikal" OR "Application Specialist" OR "Product Specialist") Türkiye',
+    'site:linkedin.com/jobs ("Ar-Ge" OR "Yapay Zeka" OR "AI") (medikal OR sağlık) Türkiye'
 ]
 
-def fetch_rss_jobs(max_items=12):
+def fetch_rss_jobs(max_items=18):
     found = []
     seen_links = set()
     headers = {"User-Agent": "Mozilla/5.0"}
@@ -59,7 +52,15 @@ def fetch_rss_jobs(max_items=12):
                 if not link or link in seen_links:
                     continue
                 seen_links.add(link)
-                source = "LinkedIn" if "linkedin" in query.lower() else "Kariyer.net"
+                q_low = query.lower()
+                if "linkedin" in q_low:
+                    source = "LinkedIn"
+                elif "kariyer.net" in q_low:
+                    source = "Kariyer.net"
+                elif "freehire.me" in q_low:
+                    source = "FreeHire"
+                else:
+                    source = "BiyomedikalIK"
                 found.append({
                     "raw_title": title,
                     "url": link,
@@ -74,20 +75,38 @@ def fetch_rss_jobs(max_items=12):
 
 def call_gemini(raw_jobs):
     today_tr = (datetime.datetime.utcnow() + datetime.timedelta(hours=3)).strftime("%Y-%m-%d")
-    prompt = f"""Sen kıdemli bir kariyer ve iş ilanı analiz ajanısın.
-Aşağıdaki aday profilini ve RSS üzerinden toplanan ham ilan başlıklarını incele.
-Sadece aday profiline uygun olanları seç (en fazla 8 adet) ve her biri için geçerli bir JSON dizisi döndür.
+    prompt = f"""Sen Orhun Özgür'ün iş ilanı ajansının yöneticisisin.
+Aşağıdaki aday profilini ve RSS'ten toplanan ham ilan başlıklarını değerlendir. En fazla 8 yeni ve uygun ilan seç.
 
-Kurallar:
-- Yanıtında markdown veya ```json etiketi kullanma; sadece saf JSON nesnesi döndür.
-- Her ilan için şu anahtarları eksiksiz doldur:
-  id, title, company, source ("LinkedIn" veya "Kariyer.net"), location, work_model ("Ofis", "Hibrit" veya "Uzaktan"),
-  category, posted_date ("{today_tr}"), match_score (70-98 arası tam sayı), url,
-  summary (3 kısa maddelik dizi),
-  company_intel (nesne: reputation, owners, hq, salary_estimate),
-  portfolio (metin),
-  red_flags (varsa kısa uyarı, yoksa boş string ""),
-  cover_letter (adayın deneyimleri ve HAMLE, İLAÇ REHBERİ, HEYET REHBERİ, S-AKVES gibi en alakalı projelerini anan 1 paragraflık Türkçe önyazı).
+PUANLAMA (0-100):
+- Rol uyumu: 40 puan
+- Nitelik uyumu: 30 puan
+- Şehir: 20 puan (İzmir/Antalya/Ankara: 20, Uzaktan: 15, diğerleri: 5)
+- İlan netliği: 10 puan
+- Teknik servis, bakım, onarım ağırlıklı ilanlarda service=true yap ve score değerini EN ÇOK 45 ile sınırla.
+- Tekniker, stajyer veya puanı 30 altı ilanları hiç ekleme.
+
+ÖNYAZI KURALLARI (Sadece puanı en yüksek 3 ilana yaz, diğerlerinde letter=""):
+- 110-150 kelimelik, sade ve profesyonel Türkçe önyazı.
+- ASLA askerî proje adı veya birlik/kurum adı (TSK, Sahra Sıhhiye, Etimesgut, HAMLE, S-AKVES vb.) YAZMA.
+- Deneyimleri sivil ve teknik karşılıklarıyla anlat.
+
+VERİ DÜRÜSTLÜĞÜ:
+- Bulamadığın bilgiyi uydurma; bilinmeyen string alanları "" bırak, listeleri [] bırak.
+- İlan metnini kopyalama; 1-2 sade cümleyle özetle.
+- Sadece saf JSON döndür (markdown veya ```json etiketi yok).
+
+Her ilan nesnesinde şu alanlar olsun:
+id (kısa ascii-kebab-id), title, company, source, location, work_model ("Ofis" / "Hibrit" / "Uzaktan"),
+category, posted_date ("{today_tr}"), deadline ("" veya YYYY-MM-DD),
+score (0-100 tam sayı), service (true/false), url,
+summary (2-3 kısa maddelik dizi),
+have (adayda olan eşleşen yetkinlikler listesi),
+missing (eksik veya şüpheli şartlar listesi),
+check (doğrulanması gereken notlar listesi),
+company_intel (nesne: reputation, owners, hq, salary_estimate),
+portfolio (metin),
+letter (110-150 kelimelik Türkçe önyazı veya "")
 
 ADAY PROFİLİ:
 {PROFILE_SUMMARY}
@@ -95,14 +114,13 @@ ADAY PROFİLİ:
 HAM İLANLAR:
 {json.dumps(raw_jobs, ensure_ascii=False)}
 
-Döndürülecek üst JSON formatı:
+Çıktı formatı:
 {{ "jobs": [ ... ] }}
 """
-
     endpoint = f"[https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=](https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=){GEMINI_API_KEY}"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"}
+        "generationConfig": {"temperature": 0.25, "responseMimeType": "application/json"}
     }
     data = json.dumps(payload).encode("utf-8")
     req = urllib.request.Request(
@@ -143,32 +161,34 @@ if __name__ == "__main__":
         save_jobs(existing.get("jobs", []))
         raise SystemExit(0)
 
-    raw_jobs = fetch_rss_jobs(max_items=12)
+    raw_jobs = fetch_rss_jobs(max_items=18)
     print(f"RSS üzerinden {len(raw_jobs)} ham kayıt bulundu.")
 
     if not raw_jobs:
-        print("Yeni RSS kaydı bulunamadı; mevcut liste ve zaman damgası güncelleniyor.")
+        print("Yeni RSS kaydı bulunamadı.")
         save_jobs(existing.get("jobs", []))
         raise SystemExit(0)
 
     try:
         new_jobs = call_gemini(raw_jobs)
         if new_jobs:
-            # Yeni ilanları üste ekle, tekrar eden URL'leri ayıkla
-            seen_urls = set()
+            seen_keys = set()
             merged = []
             for j in new_jobs + existing.get("jobs", []):
-                u = j.get("url", "")
-                if u and u in seen_urls:
+                key = f"{j.get('company','').lower()}|{j.get('title','').lower()}"
+                url = j.get("url", "")
+                if key in seen_keys or (url and url in seen_keys):
                     continue
-                if u:
-                    seen_urls.add(u)
+                seen_keys.add(key)
+                if url:
+                    seen_keys.add(url)
                 merged.append(j)
-            save_jobs(merged[:20])
+            # Puana göre sırala
+            merged.sort(key=lambda x: x.get("score", x.get("match_score", 0)), reverse=True)
+            save_jobs(merged[:25])
             print(f"{len(new_jobs)} yeni ilan işlendi ve jobs.json güncellendi.")
         else:
             save_jobs(existing.get("jobs", []))
-            print("Gemini boş liste döndürdü; mevcut ilanlar korundu.")
     except Exception as e:
         print(f"Gemini API hatası: {e}")
         save_jobs(existing.get("jobs", []))
