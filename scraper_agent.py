@@ -2,8 +2,11 @@ import json
 import os
 import datetime
 import urllib.request
+import urllib.parse
+import xml.etree.ElementTree as ET
+import re
 
-GEMINI_API_KEY = os.environ.get("LLM_API_KEY", "")
+GEMINI_API_KEY = os.environ.get("LLM_API_KEY", "").strip()
 
 PROFILE_SUMMARY = """
 Aday: Orhun Özgür (27), İzmir Karşıyaka (Ankara ve Samsun görev/saha tecrübesi var).
@@ -28,26 +31,144 @@ Hedef Pozisyonlar:
 6. AI / Yapay zeka mühendisliği
 """
 
-def update_timestamp_only():
+SEARCH_QUERIES = [
+    'site:linkedin.com/jobs ("Biyomedikal Mühendisi" OR "Biomedical Engineer") Türkiye',
+    'site:linkedin.com/jobs ("Aplikasyon Uzmanı" OR "Application Specialist") medikal OR sağlık',
+    'site:linkedin.com/jobs ("Ar-Ge" OR "Yapay Zeka" OR "AI") (medikal OR sağlık) Türkiye',
+    'site:kariyer.net ("Biyomedikal" OR "Aplikasyon Uzmanı" OR "Klinik Destek")',
+    'site:kariyer.net ("Sağlık Turizmi" OR "Ürün Uzmanı") medikal'
+]
+
+def fetch_rss_jobs(max_items=12):
+    found = []
+    seen_links = set()
+    headers = {"User-Agent": "Mozilla/5.0"}
+
+    for query in SEARCH_QUERIES:
+        encoded = urllib.parse.quote(query)
+        rss_url = f"https://news.google.com/rss/search?q={encoded}&hl=tr&gl=TR&ceid=TR:tr"
+        try:
+            req = urllib.request.Request(rss_url, headers=headers)
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                xml_data = resp.read()
+            root = ET.fromstring(xml_data)
+            for item in root.findall(".//item"):
+                title = (item.findtext("title") or "").strip()
+                link = (item.findtext("link") or "").strip()
+                pub_date = (item.findtext("pubDate") or "").strip()
+                if not link or link in seen_links:
+                    continue
+                seen_links.add(link)
+                source = "LinkedIn" if "linkedin" in query.lower() else "Kariyer.net"
+                found.append({
+                    "raw_title": title,
+                    "url": link,
+                    "source": source,
+                    "pub_date": pub_date
+                })
+                if len(found) >= max_items:
+                    return found
+        except Exception as e:
+            print(f"RSS uyarı ({query}): {e}")
+    return found
+
+def call_gemini(raw_jobs):
+    today_tr = (datetime.datetime.utcnow() + datetime.timedelta(hours=3)).strftime("%Y-%m-%d")
+    prompt = f"""Sen kıdemli bir kariyer ve iş ilanı analiz ajanısın.
+Aşağıdaki aday profilini ve RSS üzerinden toplanan ham ilan başlıklarını incele.
+Sadece aday profiline uygun olanları seç (en fazla 8 adet) ve her biri için geçerli bir JSON dizisi döndür.
+
+Kurallar:
+- Yanıtında markdown veya ```json etiketi kullanma; sadece saf JSON nesnesi döndür.
+- Her ilan için şu anahtarları eksiksiz doldur:
+  id, title, company, source ("LinkedIn" veya "Kariyer.net"), location, work_model ("Ofis", "Hibrit" veya "Uzaktan"),
+  category, posted_date ("{today_tr}"), match_score (70-98 arası tam sayı), url,
+  summary (3 kısa maddelik dizi),
+  company_intel (nesne: reputation, owners, hq, salary_estimate),
+  portfolio (metin),
+  red_flags (varsa kısa uyarı, yoksa boş string ""),
+  cover_letter (adayın deneyimleri ve HAMLE, İLAÇ REHBERİ, HEYET REHBERİ, S-AKVES gibi en alakalı projelerini anan 1 paragraflık Türkçe önyazı).
+
+ADAY PROFİLİ:
+{PROFILE_SUMMARY}
+
+HAM İLANLAR:
+{json.dumps(raw_jobs, ensure_ascii=False)}
+
+Döndürülecek üst JSON formatı:
+{{ "jobs": [ ... ] }}
+"""
+
+    endpoint = f"[https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=](https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=){GEMINI_API_KEY}"
+    payload = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"}
+    }
+    data = json.dumps(payload).encode("utf-8")
+    req = urllib.request.Request(
+        endpoint,
+        data=data,
+        headers={"Content-Type": "application/json"},
+        method="POST"
+    )
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        result = json.loads(resp.read().decode("utf-8"))
+
+    text = result["candidates"][0]["content"]["parts"][0]["text"].strip()
+    text = re.sub(r"^```json\s*|\s*```$", "", text, flags=re.MULTILINE).strip()
+    parsed = json.loads(text)
+    return parsed.get("jobs", [])
+
+def load_existing():
     try:
         with open("jobs.json", "r", encoding="utf-8") as f:
-            data = json.load(f)
-    except FileNotFoundError:
-        data = {"jobs": []}
+            return json.load(f)
+    except Exception:
+        return {"last_updated": "", "jobs": []}
+
+def save_jobs(jobs_list):
     now_tr = (datetime.datetime.utcnow() + datetime.timedelta(hours=3)).strftime("%Y-%m-%d %H:%M TRT")
-    data["last_updated"] = now_tr
+    out = {
+        "last_updated": now_tr,
+        "jobs": jobs_list
+    }
     with open("jobs.json", "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
+        json.dump(out, f, ensure_ascii=False, indent=2)
 
 if __name__ == "__main__":
+    existing = load_existing()
+
     if not GEMINI_API_KEY:
-        print("LLM_API_KEY tanımlı değil; mevcut jobs.json zaman damgası güncelleniyor.")
-        update_timestamp_only()
-    else:
-        prompt = f"""Aşağıdaki aday profiline göre Türkiye'deki güncel LinkedIn ve Kariyer.net ilanlarını simüle et veya gerçekçi 4 yeni ilan fırsatı derle ve JSON döndür.
-Profil:
-{PROFILE_SUMMARY}
-"""
-        # Not: Canlı web araması / Gemini API çağrısı için buraya kendi anahtarınızla endpoint bağlanır.
-        update_timestamp_only()
-        print("jobs.json güncellendi.")
+        print("LLM_API_KEY tanımlı değil; mevcut jobs.json korunuyor.")
+        save_jobs(existing.get("jobs", []))
+        raise SystemExit(0)
+
+    raw_jobs = fetch_rss_jobs(max_items=12)
+    print(f"RSS üzerinden {len(raw_jobs)} ham kayıt bulundu.")
+
+    if not raw_jobs:
+        print("Yeni RSS kaydı bulunamadı; mevcut liste ve zaman damgası güncelleniyor.")
+        save_jobs(existing.get("jobs", []))
+        raise SystemExit(0)
+
+    try:
+        new_jobs = call_gemini(raw_jobs)
+        if new_jobs:
+            # Yeni ilanları üste ekle, tekrar eden URL'leri ayıkla
+            seen_urls = set()
+            merged = []
+            for j in new_jobs + existing.get("jobs", []):
+                u = j.get("url", "")
+                if u and u in seen_urls:
+                    continue
+                if u:
+                    seen_urls.add(u)
+                merged.append(j)
+            save_jobs(merged[:20])
+            print(f"{len(new_jobs)} yeni ilan işlendi ve jobs.json güncellendi.")
+        else:
+            save_jobs(existing.get("jobs", []))
+            print("Gemini boş liste döndürdü; mevcut ilanlar korundu.")
+    except Exception as e:
+        print(f"Gemini API hatası: {e}")
+        save_jobs(existing.get("jobs", []))
