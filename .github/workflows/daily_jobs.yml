@@ -1,0 +1,34 @@
+name: Daily Job Agent (09:00 TRT)
+
+on:
+  schedule:
+    - cron: '0 6 * * *' # 06:00 UTC = 09:00 TRT
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-jobs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repo'yu indir
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Ajan betiğini çalıştır
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: python scraper_agent.py
+
+      - name: Güncellenen jobs.json dosyasını kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add jobs.json
+          git diff --cached --quiet || git commit -m "chore: günlük iş ilanları güncellendi"
+          git push
