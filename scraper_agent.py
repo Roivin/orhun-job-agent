@@ -7,6 +7,7 @@ import xml.etree.ElementTree as ET
 import re
 
 GEMINI_API_KEY = os.environ.get("LLM_API_KEY", "").strip()
+API_HOST = "generativelanguage.googleapis.com"
 
 PROFILE_SUMMARY = """
 Aday: Orhun Özgür (27), İzmir Karşıyaka (Ankara ve Antalya deneyimi var).
@@ -39,7 +40,7 @@ def fetch_rss_jobs(max_items=18):
 
     for query in SEARCH_QUERIES:
         encoded = urllib.parse.quote(query)
-        rss_url = f"https://news.google.com/rss/search?q={encoded}&hl=tr&gl=TR&ceid=TR:tr"
+        rss_url = "https://" + "news.google.com/rss/search?q=" + encoded + "&hl=tr&gl=TR&ceid=TR:tr"
         try:
             req = urllib.request.Request(rss_url, headers=headers)
             with urllib.request.urlopen(req, timeout=15) as resp:
@@ -119,7 +120,7 @@ HAM İLANLAR:
 """
 
     # Önce API anahtarının erişebildiği aktif modelleri listele
-    models_url = f"[https://generativelanguage.googleapis.com/v1beta/models?key=](https://generativelanguage.googleapis.com/v1beta/models?key=){GEMINI_API_KEY}"
+    models_url = "https://" + API_HOST + "/v1beta/models?key=" + GEMINI_API_KEY
     with urllib.request.urlopen(models_url, timeout=15) as m_resp:
         models_data = json.loads(m_resp.read().decode("utf-8"))
 
@@ -133,7 +134,7 @@ HAM İLANLAR:
     )
     print(f"Kullanılan model: {model_name}")
 
-    endpoint = f"[https://generativelanguage.googleapis.com/v1beta/](https://generativelanguage.googleapis.com/v1beta/){model_name}:generateContent?key={GEMINI_API_KEY}"
+    endpoint = "https://" + API_HOST + "/v1beta/" + model_name + ":generateContent?key=" + GEMINI_API_KEY
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.25, "responseMimeType": "application/json"}
