@@ -69,6 +69,7 @@
       color: var(--accent);
       border-color: rgba(56, 189, 248, 0.4);
     }
+    .btn-scan:disabled { opacity: 0.6; cursor: wait; }
     .container {
       max-width: 1180px;
       margin: 0 auto;
@@ -276,6 +277,8 @@
       border-radius: 999px;
       display: none;
       z-index: 100;
+      max-width: 90%;
+      text-align: center;
     }
   </style>
 </head>
@@ -287,7 +290,7 @@
         <div class="updated" id="lastUpdated">Veri yükleniyor...</div>
       </div>
       <div class="header-btns">
-        <a class="btn-top btn-scan" href="https://github.com/Roivin/orhun-job-agent/actions/workflows/daily_jobs.yml" target="_blank" rel="noopener">⚡ Şimdi Tara</a>
+        <button class="btn-top btn-scan" id="btnScan" onclick="triggerScan()">⚡ Şimdi Tara</button>
         <button class="btn-top" onclick="loadJobs(true)">↻ Yenile</button>
       </div>
     </div>
@@ -322,12 +325,71 @@
     <div class="job-list" id="jobList"></div>
   </main>
 
-  <div class="toast" id="toast">Önyazı panoya kopyalandı!</div>
+  <div class="toast" id="toast"></div>
 
   <script>
     let allJobs = [];
     let currentFilter = 'all';
     const STORAGE_KEY = 'orhun_job_statuses_v1';
+    const TOKEN_KEY = 'orhun_gh_pat_v1';
+
+    function showToast(msg, ms = 2500) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.style.display = 'block';
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => { t.style.display = 'none'; }, ms);
+    }
+
+    async function triggerScan() {
+      let token = localStorage.getItem(TOKEN_KEY);
+      if (!token) {
+        token = prompt("GitHub Personal Access Token (github_pat_...) girin.\nBu anahtar sadece bu cihazın tarayıcısında saklanır:");
+        if (!token || !token.trim()) return;
+        token = token.trim();
+        localStorage.setItem(TOKEN_KEY, token);
+      }
+
+      const btn = document.getElementById('btnScan');
+      btn.disabled = true;
+      btn.textContent = '⏳ Başlatılıyor...';
+
+      try {
+        const res = await fetch('https://api.github.com/repos/Roivin/orhun-job-agent/actions/workflows/daily_jobs.yml/dispatches', {
+          method: 'POST',
+          headers: {
+            'Accept': 'application/vnd.github+json',
+            'Authorization': 'Bearer ' + token,
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({ ref: 'main' })
+        });
+
+        if (res.status === 204) {
+          showToast('Tarama başlatıldı! ~45 sn içinde liste otomatik yenilenecek.', 5000);
+          btn.textContent = '⏳ Taranıyor...';
+          setTimeout(() => {
+            loadJobs(true);
+            btn.disabled = false;
+            btn.textContent = '⚡ Şimdi Tara';
+            showToast('İlanlar yenilendi!', 2500);
+          }, 45000);
+        } else if (res.status === 401 || res.status === 403) {
+          localStorage.removeItem(TOKEN_KEY);
+          showToast('Token geçersiz veya yetkisiz. Tekrar deneyin.', 4000);
+          btn.disabled = false;
+          btn.textContent = '⚡ Şimdi Tara';
+        } else {
+          showToast('Hata oluştu: HTTP ' + res.status, 3500);
+          btn.disabled = false;
+          btn.textContent = '⚡ Şimdi Tara';
+        }
+      } catch (err) {
+        showToast('Bağlantı hatası. İnternetinizi kontrol edin.', 3500);
+        btn.disabled = false;
+        btn.textContent = '⚡ Şimdi Tara';
+      }
+    }
 
     function getStatuses() {
       try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); }
@@ -357,9 +419,7 @@
 
     function copyText(text) {
       navigator.clipboard.writeText(text).then(() => {
-        const t = document.getElementById('toast');
-        t.style.display = 'block';
-        setTimeout(() => t.style.display = 'none', 1800);
+        showToast('Önyazı panoya kopyalandı!', 1800);
       });
     }
 
