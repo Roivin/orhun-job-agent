@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 16:09 TRT",
+  "last_updated": "2026-12-26 15:33 TRT",
   "jobs": [
     {
       "id": "job-001",
@@ -56,180 +56,78 @@
     {
       "id": "biyomedikal-muhendisi-sorumlu-mudur",
       "title": "Biyomedikal Mühendisi - Sorumlu Müdür",
-      "company": "BiyomedikalIK Danışmanlık",
-      "source": "BiyomedikalIK",
-      "location": "İzmir",
-      "work_model": "Ofis",
-      "category": "Biyomedikal Mühendisliği",
-      "posted_date": "2026-12-05",
-      "deadline": "",
-      "score": 92,
-      "service": false,
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVE8wZHFZb255WEdXSW1TMU1WeV9ZQ2c0OVJEWVBQd0xVdW4zVG5mT3hmVHNpa0tpOGpMOHQ4b2RlbmUxYXhVZ2pJcEJycHB6Z3BCVXpOclhRWDlzN0VlczEwZzEtT3c3Vld1T1JHTFhHdEM1ekZfWDdBTVNIa2EtXzh2WEw?oc=5",
-      "summary": [
-        "Tıbbi cihaz yönetim süreçlerinin yürütülmesi ve mevzuata uygunluk denetimi.",
-        "Sorumlu müdürlük kapsamında idari ve teknik operasyonların koordinasyonu."
-      ],
-      "have": [
-        "Biyomedikal Mühendisliği Lisans Mezuniyeti",
-        "TCESİS / TİTCK STE ve KDE Yeterlilik Belgeleri",
-        "TMMOB EMO Üyeliği",
-        "Saha ve Bakım Koordinasyon Deneyimi"
-      ],
-      "missing": [],
-      "check": [
-        "Sorumlu müdürlük için aranan resmi yıl şartının sağlanıp sağlanmadığı netleştirilmeli."
-      ],
-      "company_intel": {
-        "reputation": "Sektörde bilinen bir kariyer ve ilan platformu.",
-        "owners": "",
-        "hq": "İzmir",
-        "salary_estimate": "45000-60000 TL"
-      },
-      "portfolio": "Tıbbi cihaz bakım, kalibrasyon ve yasal süreçlerin yönetimi.",
-      "letter": "Sayın İşe Alım Yetkilisi,\n\nİzmir Demokrasi Üniversitesi Biyomedikal Mühendisliği mezunu ve TMMOB EMO üyesi bir mühendis olarak, tıbbi cihazların bakım, onarım, kalibrasyon koordinasyonu ve mevzuata uyum süreçlerinde kapsamlı saha tecrübesine sahibim. Sahip olduğum TCESİS ve TİTCK yeterlilik belgeleri, yasal süreçlerin yönetilmesinde kritik avantaj sağlamaktadır.\n\nGeçmiş dönemde uluslararası ilişkiler, teknik operasyonlar ve kalite güvence süreçlerinde edindiğim yetkinlikleri, kurumunuzun sorumlu müdürlük pozisyonuna aktarmaya hazırım. Süreç yönetimindeki hassasiyetim ve teknik altyapım ile ekibinize değer katacağıma inanıyorum.\n\nBaşvurumun detaylarını görüşmek üzere sizinle tanışmayı dört gözle beklerim.\n\nSaygılarımla,\nOrhun Özgür"
-    },
-    {
-      "id": "biyomedikal-sorumlusu",
-      "title": "Biyomedikal Sorumlusu",
       "company": "BiyomedikalIK",
       "source": "BiyomedikalIK",
       "location": "İzmir",
       "work_model": "Ofis",
       "category": "Biyomedikal Mühendisliği",
-      "posted_date": "2026-02-19",
+      "posted_date": "2026-12-26",
       "deadline": "",
-      "score": 90,
+      "score": 85,
+      "service": false,
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVE8wZHFZb255WEdXSW1TMU1WeV9ZQ2c0OVJEWVBQd0xVdW4zVG5mT3hmVHNpa0tpOGpMOHQ4b2RlbmUxYXhVZ2pJcEJycHB6Z3BCVXpOclhRWDlzN0VlczEwZzEtT3c3Vld1T1JHTFhHdEM1ekZfWDdBTVNIa2EtXzh2WEw?oc=5",
+      "summary": [
+        "Tıbbi cihaz yönetim süreçlerinin koordinasyonu ve denetimi.",
+        "Sorumlu müdürlük kapsamında yasal mevzuat ve kalibrasyon takibi.",
+        "Teknik operasyonların yönetilmesi ve raporlanması."
+      ],
+      "have": [
+        "Biyomedikal Mühendisliği lisans derecesi",
+        "TCESİS / TİTCK STE ve KDE yeterlilik belgeleri",
+        "Tıbbi cihaz bakım, onarım ve kalibrasyon koordinasyon deneyimi"
+      ],
+      "missing": [
+        "Yasal mevzuat süreçlerinde kıdem beklentisi"
+      ],
+      "check": [
+        "Sorumlu müdürlük belgesi kapsamı doğrulanmalı"
+      ],
+      "company_intel": {
+        "reputation": "Sektörel",
+        "owners": "",
+        "hq": "İzmir",
+        "salary_estimate": "35000-45000 TRY"
+      },
+      "portfolio": "Biyomedikal mühendisliği alanındaki bakım, onarım ve kalibrasyon koordinasyon deneyimlerim ve ilgili yasal yeterlilik belgelerim ile bu pozisyona tam uyum sağlamaktayım.",
+      "letter": "Sayın İşe Alım Ekibi,\n\nİzmir Demokrasi Üniversitesi Biyomedikal Mühendisliği mezunu ve TCESİS/TİTCK belgelerine sahip bir profesyonel olarak, kurumunuzdaki Sorumlu Müdür ve Biyomedikal Mühendisliği pozisyonuna başvurmaktan mutluluk duyuyorum.\n\nGeçmiş çalışmalarımda tıbbi cihazların bakım, onarım ve kalibrasyon süreçlerini koordine ettim; aynı zamanda çevrimdışı karar destek yazılımları geliştirerek teknik altyapıyı güçlendirdim. Sektördeki uluslararası ilişkiler, saha servis yönetimi ve teknik dokümantasyon konularındaki birikimim, hastane ve klinik standartlarına tam uyum sağlamama olanak tanımaktadır. İzmir'de ikamet eden ve bölge dinamiklerine hakim bir mühendis olarak, kalite ve güvenilirlik odaklı operasyonlarınıza değer katacağıma inanıyorum.\n\nBaşvurumun detaylarını görüşmek ve ekibinize katkılarımı aktarmak üzere mülakata davetinizi dilerim.\n\nSaygılarımla,\nOrhun Özgür"
+    },
+    {
+      "id": "biyomedikal-sorumlusu",
+      "title": "Biyomedikal Sorumlusu İş İlanları",
+      "company": "BiyomedikalIK",
+      "source": "BiyomedikalIK",
+      "location": "İzmir",
+      "work_model": "Ofis",
+      "category": "Biyomedikal Mühendisliği",
+      "posted_date": "2026-12-26",
+      "deadline": "",
+      "score": 85,
       "service": false,
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EcF9SeUdRbGE1X01SQVQzYXVsTlIwYnhoZ2FtaU9FanVzWVN0SW9GUGZoRlZVRk44OWhLX3dGTEktY0FyQ1h1SGxwNThTU1lFMTJoZUVYNUE?oc=5",
       "summary": [
         "Sağlık kurumlarında biyomedikal birimlerin yönetimi.",
-        "Cihaz envanteri, bakım planlaması ve kalite standartlarının takibi."
+        "Cihaz parkurunun operasyonel takibi ve bakım planlaması.",
+        "Kalite ve akreditasyon süreçlerine uyum."
       ],
       "have": [
-        "Biyomedikal Mühendisliği Diploması",
-        "Saha Servis ve Koordinasyon Deneyimi",
-        "İzmir Bölge Hakimiyeti"
-      ],
-      "missing": [],
-      "check": [
-        "Hastane içi mi yoksa firma bünyesinde mi olduğu netleştirilmeli."
-      ],
-      "company_intel": {
-        "reputation": "Sağlık sektörü istihdam platformu.",
-        "owners": "",
-        "hq": "İzmir",
-        "salary_estimate": "42000-58000 TL"
-      },
-      "portfolio": "Tıbbi cihaz parkı yönetimi ve bakım koordinasyonu.",
-      "letter": ""
-    },
-    {
-      "id": "biyomedikal-muhendisi-ve-teknikeri",
-      "title": "Biyomedikal Mühendisi ve Biyomedikal Teknikeri",
-      "company": "BiyomedikalIK",
-      "source": "BiyomedikalIK",
-      "location": "İzmir",
-      "work_model": "Ofis",
-      "category": "Biyomedikal Mühendisliği",
-      "posted_date": "2026-09-10",
-      "deadline": "",
-      "score": 90,
-      "service": false,
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWxDdllzZ1RRektkcnhsUVEyckoteFBBUUd1SmllOWc2RExxR0RYNERNS05adm1YSjBia1NfS1RWRzROakIzbUFqcFVmcnd6b1ItWTJ1ME1ObXE5M2xmbkxaWmNwazRQOFMwc1FSQjk2X2tSWTY2M2pQNkZjT25RVkFreHEzNGZoTTRleDZySVBzd0U?oc=5",
-      "summary": [
-        "Medikal sektörde görev alacak biyomedikal mühendisi arayışı.",
-        "Teknik ve operasyonel süreçlerin yürütülmesi."
-      ],
-      "have": [
-        "Biyomedikal Mühendisliği Lisans Mezuniyeti",
-        "Disera ve İlgili Kurumlarda Saha Deneyimi",
-        "Python ve Yazılım Geliştirme Yetkinliği"
-      ],
-      "missing": [],
-      "check": [
-        "Açık pozisyonun mühendislik kadrosu detayları görüşülmeli."
-      ],
-      "company_intel": {
-        "reputation": "Sektörel ilan ve danışmanlık ağı.",
-        "owners": "",
-        "hq": "İzmir",
-        "salary_estimate": "40000-55000 TL"
-      },
-      "portfolio": "Tıbbi cihaz bakım-onarım ve karar destek yazılımları geliştirme.",
-      "letter": ""
-    },
-    {
-      "id": "delta-trade-saglik-as",
-      "title": "DELTA TRADE COMPANY SAĞLIK A.Ş İş İlanları",
-      "company": "Delta Trade Company Sağlık A.Ş.",
-      "source": "BiyomedikalIK",
-      "location": "Ankara",
-      "work_model": "Ofis",
-      "category": "İş Geliştirme ve Satış Sonrası",
-      "posted_date": "2026-01-05",
-      "deadline": "",
-      "score": 85,
-      "service": false,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeWotRjZBc3BneEVqcHhfdEhtZWFpcnByVTdmTVBhVHNjOTNacWE1ZVEzd1NSV2VQaWV0dndHNG1taXFIeHdPT2JxQnE5RkI5dzV6WlJ6eTY4RFQ3TExhUEVWQjl1c1lQTUVHcHpmR2tYZy1SOEJSOWJFSVdVWlVZVEtnVDRkeThBZ0R3U19NTndTbnZp?oc=5",
-      "summary": [
-        "Sağlık sektöründe uluslararası ticaret ve medikal ürün yönetimi.",
-        "Satış sonrası koordinasyon ve iş geliştirme faaliyetleri."
-      ],
-      "have": [
-        "Uluslararası İlişkiler ve İş Geliştirme Deneyimi",
-        "İngilizce (C1 düzeyi)",
-        "Satış Sonrası Koordinasyon"
-      ],
-      "missing": [],
-      "check": [
-        "İlanın spesifik departman detayı görüşmede netleştirilmeli."
-      ],
-      "company_intel": {
-        "reputation": "Medikal dış ticaret ve sağlık ürünleri tedarikçisi.",
-        "owners": "",
-        "hq": "Ankara",
-        "salary_estimate": "40000-55000 TL"
-      },
-      "portfolio": "Uluslararası medikal markalarla iş geliştirme ve süreç koordinasyonu.",
-      "letter": "Sayın Yetkili,\n\nUluslararası medikal markalarla yürüttüğüm iş geliştirme ve satış sonrası koordinasyon deneyimlerimle, Delta Trade Company Sağlık A.Ş. bünyesindeki açık pozisyona güçlü bir aday olduğumu düşünüyorum. C1 düzeyindeki İngilizce yetkinliğim ve global pazar dinamiklerine olan hakimiyetim sayesinde dış ticaret operasyonlarına hızlıca adapte olabilmekteyim.\n\nGeçmiş iş deneyimlerimde edindiğim MRP, forecast ve müşteri ilişkileri yönetimini, şirketinizin büyüme hedefleri doğrultusunda kullanmayı hedefliyorum. Teknik ve idari yönlerimi harmanlayarak departmanınıza katma değer sağlamaya hazırım.\n\nPozisyon detaylarını görüşmek üzere görüşme talep ediyorum.\n\nSaygılarımla,\nOrhun Özgür"
-    },
-    {
-      "id": "skopi-medikal-is-ilanlari",
-      "title": "SKOPİ MEDİKAL MALZEMELERİ İŞ İLANLARI",
-      "company": "Skopi Medikal",
-      "source": "BiyomedikalIK",
-      "location": "İzmir",
-      "work_model": "Ofis",
-      "category": "Klinik Destek / Ürün Uzmanlığı",
-      "posted_date": "2026-01-09",
-      "deadline": "",
-      "score": 85,
-      "service": false,
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSEJPcUVaUC1OX3dzRE1kSzZGZEFhaWtzVDJoVkttRFJGSWxWRDlwRUVHcU5rdWg3eklWMUFnOThWWDVha2tDUGN1dFVHM0N4OFFUWmNJM0ZSd3pNVmNhSU5zYnpZdk10S1NtZnUxOWJRb1RZVXNCcmc2bUFOVTV1Wm1GWUlJdnFfU1U0R1ZuNzlSaG5wTE5TcmJoc2Y3NUlxc0NSZ1FfSlV3eHNtWUpFOFVPVnhQU3VoUGhNRDdBaWJ1aUxUQ2JEVWp1eHhLNDFOVUUyX2FKTG1RVjY5OS1XTGtQaFotdE1UR2dWemdEQi1rUHJJRWpJSi1sa3I?oc=5",
-      "summary": [
-        "Tıbbi cihaz satışı, tanıtımı ve teknik destek hizmetleri.",
-        "Hastanelerle ilişkiler ve ürün aplikasyon yönetimi."
-      ],
-      "have": [
-        "Biyomedikal Mühendisliği Altyapısı",
-        "Saha Servis ve Laboratuvar Cihazları Deneyimi",
-        "İngilizce İletişim Becerisi"
+        "Biyomedikal mühendisliği lisans derecesi",
+        "TİTCK ve TCESİS yeterlilik belgeleri",
+        "Hastane ve laboratuvar cihazları yönetim deneyimi"
       ],
       "missing": [
-        "Doğrudan satış hedefi odaklı uzun süreli tecrübe"
+        "Kıdemli hastane yönetimi tecrübesi"
       ],
       "check": [
-        "Seyahat engeli durumu teyit edilmeli"
+        "İzmir içi hastane lokasyonları netleştirilmeli"
       ],
       "company_intel": {
-        "reputation": "Medikal sarf ve cihaz tedarikçisi",
-        "owners": "Bilinmiyor",
+        "reputation": "Sektörel",
+        "owners": "",
         "hq": "İzmir",
-        "salary_estimate": "40000-60000 TL"
+        "salary_estimate": "38000-48000 TRY"
       },
-      "portfolio": "İzmir merkezli laboratuvar ve medikal cihaz bakım/onarım ile saha servis deneyimleri bu pozisyon için güçlü bir referanstır.",
-      "letter": "Sayın İşe Alım Yetkilisi,\n\nSkopi Medikal bünyesinde değerlendirilebilecek klinik destek ve ürün uzmanlığı pozisyonu için başvuruda bulunuyorum. İzmir Demokrasi Üniversitesi Biyomedikal Mühendisliği mezuniyetim ve saha servis mühendisi olarak edindiğim pratik tecrübeler sayesinde hastane ve laboratuvar ortamındaki tıbbi cihazların işleyişine tamamen hâkimim. Cihazların kurulumu, bakımı ve son kullanıcılara aktarılması süreçlerinde aktif rol oynadım.\n\nTeknik altyapım, müşteri ilişkilerindeki gücüm ve problem çözme odaklı yaklaşımımla şirketinizin kalite standartlarını en üst seviyede temsil etmeye hazırım. Pozisyonun gereklilikleri doğrultusunda ekibinize sağlayabileceğim katkıları görüşmek üzere mülakata davetinizi beklerim.\n\nSaygılarımla,\nOrhun Özgür"
+      "portfolio": "İzmir'deki hastane stajı ve saha servis mühendisliği geçmişimle klinik biyomedikal birimlerini yönetmek için gereken yetkinliğe sahibim.",
+      "letter": ""
     },
     {
       "id": "akel-tibbi-cihaz-as",
@@ -267,79 +165,231 @@
       "letter": "Sayın İşe Alım Yöneticisi,\n\nAnkara ve İzmir bölgelerinde sahip olduğum medikal sektör tecrübesi ve biyomedikal mühendisliği altyapım ile Akel Tıbbi Cihaz A.Ş. ekibine katılarak önemli katkılar sunabileceğime inanıyorum. Tıbbi cihazların bakım, onarım süreçleri ve klinik destek faaliyetlerindeki pratik birikimim, müşteri memnuniyetini en üst düzeye çıkarmamı sağlamaktadır.\n\nAnalitik düşünce yapım, Python tabanlı süreç optimizasyonu becerilerim ve güçlü iletişim yeteneğimle şirketinizin bölgedeki operasyonlarını güçlendirmeyi hedefliyorum.\n\nUygun gördüğünüz takdirde detayları görüşmek isterim.\n\nSaygıyma,\nOrhun Özgür"
     },
     {
-      "id": "akel-tibbi-cihaz-is-ilanlari",
-      "title": "AKEL TIBBİ CİHAZ A.Ş İş İlanları",
-      "company": "Akel Tıbbi Cihaz A.Ş",
+      "id": "delta-trade-saglik-as",
+      "title": "DELTA TRADE COMPANY SAĞLIK A.Ş İş İlanları",
+      "company": "Delta Trade Company Sağlık A.Ş.",
       "source": "BiyomedikalIK",
       "location": "Ankara",
       "work_model": "Ofis",
-      "category": "Medikal Ürün ve Satış",
-      "posted_date": "2026-02-23",
+      "category": "Sağlık ve Tıbbi Cihaz Satış/Pazarlama",
+      "posted_date": "2026-12-26",
       "deadline": "",
-      "score": 75,
+      "score": 82,
+      "service": false,
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeWotRjZBc3BneEVqcHhfdEhtZWFpcnByVTdmTVBhVHNjOTNacWE1ZVEzd1NSV2VQaWV0dndHNG1taXFIeHdPT2JxQnE5RkI5dzV6WlJ6eTY4RFQ3TExhUEVWQjl1c1lQTUVHcHpmR2tYZy1SOEJSOWJFSVdVWlVZVEtnVDRkeThBZ0R3U19NTndTbnZp?oc=5",
+      "summary": [
+        "Sağlık sektöründe dış ticaret ve tıbbi cihaz tedarik operasyonları.",
+        "Uluslararası iş geliştirme ve marka temsil süreçleri.",
+        "Satış sonrası koordinasyon ve müşteri ilişkileri yönetimi."
+      ],
+      "have": [
+        "Uluslararası ilişkiler ve iş geliştirme deneyimi",
+        "İngilizce (C1) ve temel düzeyde diğer diller",
+        "Medikal sektörde fuar ve organizasyon yönetimi"
+      ],
+      "missing": [
+        "Ankara lokasyonunda çalışma koçu"
+      ],
+      "check": [
+        "Seyahat engeli durumu teyit edilmeli"
+      ],
+      "company_intel": {
+        "reputation": "İyi",
+        "owners": "",
+        "hq": "Ankara",
+        "salary_estimate": "40000-55000 TRY"
+      },
+      "portfolio": "Hasvet A.Ş. / Inosante Medikal bünyesinde yürüttüğüm uluslararası iş geliştirme, fuar organizasyonu ve satış sonrası koordinasyon görevleri ile bu ilan için güçlü bir aday profili sunuyorum.",
+      "letter": "Sayın İşe Alım Yetkilisi,\n\nDelta Trade Company Sağlık A.Ş. bünyesindeki iş fırsatları için sunduğunuz ilanı büyük bir ilgiyle inceledim. Medikal sektörde uluslararası ilişkiler, iş geliştirme ve operasyonel koordinasyon alanındaki deneyimlerimin şirketinizin vizyonuyla örtüştüğünü düşünüyorum.\n\nGeçmişte küresel medikal markalarla yürütülen projelerde aktif rol alarak dış ticaret, pazar analizi, MRP/forecast süreçleri ve fuar organizasyonlarını başarıyla yönettim. C1 seviyesindeki İngilizce yetkinliğim ve teknik altyapım, küresel ortaklıkların geliştirilmesinde köprü kurmamı sağlamaktadır. Ankara ve Antalya bölgelerindeki iş tecrübelerim sayesinde farklı pazar dinamiklerine hızla uyum sağlayabilmekteyim.\n\nŞirketinizin büyüme stratejilerine uluslararası vizyonumla katkı sunmaya hazırım. Değerlendirmeniz için teşekkür ederim.\n\nSaygılarımla,\nOrhun Özgür"
+    },
+    {
+      "id": "skopi-medikal-is-ilanlari",
+      "title": "SKOPİ MEDİKAL İş İlanları",
+      "company": "Skopi Medikal",
+      "source": "BiyomedikalIK",
+      "location": "İzmir",
+      "work_model": "Ofis",
+      "category": "Ürün/Aplikasyon Uzmanı",
+      "posted_date": "2026-12-26",
+      "deadline": "",
+      "score": 80,
+      "service": false,
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSEJPcUVaUC1OX3dzRE1kSzZGZEFhaWtzVDJoVkttRFJGSWxWRDlwRUVHcU5rdWg3eklWMUFnOThWWDVha2tDUGN1dFVHM0N4OFFUWmNJM0ZSd3pNVmNhSU5zYnpZdk10S1NtZnUxOWJRb1RZVXNCcmc2bUFOVTV1Wm1GWUlJdnFfU1U0R1ZuNzlSaG5wTE5TcmJoc2Y3NUlxc0NSZ1FfSlV3eHNtWUpFOFVPVnhQU3VoUGhNRDdBaWJ1aUxUQ2JEVWp1eHhLNDFOVUUyX2FKTG1RVjY5OS1XTGtQaFotdE1UR2dWemdEQi1rUHJJRWpJSi1sa3I?oc=5",
+      "summary": [
+        "Tıbbi cihazların tanıtımı, satışı ve klinik destek süreçleri.",
+        "Müşteri memnuniyeti ve ürün eğitimlerinin verilmesi.",
+        "İthalat ve ihracat operasyonlarına teknik katkı sağlanması."
+      ],
+      "have": [
+        "Biyomedikal mühendisliği altyapısı",
+        "Saha servis ve ürün uygulama tecrübesi",
+        "İngilizce dil yetkinliği"
+      ],
+      "missing": [
+        "Özel ürün gamı eğitimleri"
+      ],
+      "check": [
+        "Satış odaklı saha seyahat sıklığı sorulmalı"
+      ],
+      "company_intel": {
+        "reputation": "Orta-İyi",
+        "owners": "",
+        "hq": "İzmir",
+        "salary_estimate": "35000-45000 TRY"
+      },
+      "portfolio": "Saha servis mühendisliği ve iş geliştirme geçmişimle, klinik ürünlerin tanıtımı ve teknik desteği konularında etkin çözümler üretebilirim.",
+      "letter": "Sayın İşe Alım Yöneticisi,\n\nSkopi Medikal bünyesinde değerlendirilebilecek açık pozisyonlar için başvurumu sunmaktan memnuniyet duyuyorum. Biyomedikal mühendisliği eğitimim ve laboratuvar cihazları saha servis deneyimim, klinik ürünlerin teknik özelliklerini en doğru şekilde aktarmamı sağlamaktadır.\n\nDisera A.Ş. döneminde gerçekleştirdiğim analizör bakım, onarım ve envanter yönetiminin yanı sıra, Hasvet A.Ş. bünyesinde edindiğim uluslararası ilişkiler ve müşteri koordinasyonu becerilerim, ürün ve aplikasyon süreçlerinde güçlü bir temel oluşturmaktadır. Teknik bilgimi ticari bakış açısıyla harmanlayarak şirketinizin satış ve destek operasyonlarına değer katacağıma inanıyorum.\n\nZaman ayırdığınız için teşekkür eder, uygun gördüğünüz takdirde görüşmeyi dilerim.\n\nSaygılarımla,\nOrhun Özgür"
+    },
+    {
+      "id": "akel-tibbi-cihaz-as",
+      "title": "AKEL TIBBİ CİHAZ A.Ş İş İlanları",
+      "company": "Akel Tıbbi Cihaz A.Ş.",
+      "source": "BiyomedikalIK",
+      "location": "Ankara",
+      "work_model": "Ofis",
+      "category": "Biyomedikal Mühendisliği",
+      "posted_date": "2026-12-26",
+      "deadline": "",
+      "score": 78,
       "service": false,
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQclRjZ19BRWtMWEVsZnlDdFBnVFd0Qzl4UjJ6ZGJiZl9SdGhDd2gwZ0hEbXdpSEdfWlNUakdualZBV2JfSVZzYlplaXhHVXE5cEV2bS0zOEFabzh3Mi1CYmJPeFVySm1hOU8xS0VqNy1NWkpBbjhUcExzMkdVZmk1elpYYnU?oc=5",
       "summary": [
-        "Tıbbi cihazların tanıtımı, satışı ve teknik takibi.",
-        "Sağlık kurumları ile kurumsal ilişkilerin yürütülmesi."
+        "Tıbbi cihaz tedarik, kurulum ve teknik destek operasyonları.",
+        "Kamu ve özel hastane projelerinin koordinasyonu.",
+        "Kalite güvence ve teknik dosyalama."
       ],
       "have": [
-        "Biyomedikal Mühendisliği Eğitimi",
-        "Ankara Çalışma Deneyimi",
-        "Teknik ve Ticari İletişim Yetkinliği"
+        "Biyomedikal mühendisliği diploması",
+        "Cihaz bakım ve kalibrasyon koordinasyon bilgisi",
+        "Ankara çalışma deneyimi"
       ],
       "missing": [
-        "Aktif bölge satış performansı geçmişi"
+        "Kamu ihale şartnamelerine tam hakimiyet"
       ],
       "check": [
-        "Ankara ofisinde tam zamanlı çalışma şartı"
+        "Proje bazlı seyahat gereksinimi"
       ],
       "company_intel": {
-        "reputation": "Köklü tıbbi cihaz ve donanım sağlayıcısı",
-        "owners": "Bilinmiyor",
+        "reputation": "Güvenilir",
+        "owners": "",
         "hq": "Ankara",
-        "salary_estimate": "45000-65000 TL"
+        "salary_estimate": "35000-48000 TRY"
       },
-      "portfolio": "Ankara'daki geçmiş çalışma deneyimi ve medikal sektörün ticari dinamiklerine olan aşinalık ile uyumludur.",
+      "portfolio": "Ankara'daki geçmiş çalışma deneyimlerim ve tıbbi cihaz bakım-onarım koordinasyon yetkinliklerimle medikal projelerde aktif rol alabilirim.",
+      "letter": ""
+    },
+    {
+      "id": "biyomedikal-ve-tekniker",
+      "title": "Biyomedikal Mühendisi ve Biyomedikal Teknikeri",
+      "company": "BiyomedikalIK",
+      "source": "BiyomedikalIK",
+      "location": "Ankara",
+      "work_model": "Ofis",
+      "category": "Biyomedikal Mühendisliği",
+      "posted_date": "2026-12-26",
+      "deadline": "",
+      "score": 78,
+      "service": false,
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWxDdllzZ1RRektkcnhsUVEyckoteFBBUUd1SmllOWc2RExxR0RYNERNS05adm1YSjBia1NfS1RWRzROakIzbUFqcFVmcnd6b1ItWTJ1ME1ObXE5M2xmbkxaWmNwazRQOFMwc1FSQjk2X2tSWTY2M2pQNkZjT25RVkFreHEzNGZoTTRleDZySVBzd0U?oc=5",
+      "summary": [
+        "Tıbbi cihazların kurulum, bakım ve arıza giderme operasyonları.",
+        "Teknik servis ekibi içinde koordinasyon sağlanması.",
+        "Cihaz kalibrasyon ve test süreçlerinin yürütülmesi."
+      ],
+      "have": [
+        "Biyomedikal Mühendisliği diploması",
+        "Saha servis ve teknik bakım deneyimi",
+        "Ankara bölge tecrübesi"
+      ],
+      "missing": [
+        "Saha pozisyonunda esnek çalışma saatleri"
+      ],
+      "check": [
+        "Ankara'daki operasyonel merkez detayları"
+      ],
+      "company_intel": {
+        "reputation": "Standart",
+        "owners": "",
+        "hq": "Ankara",
+        "salary_estimate": "35000-45000 TRY"
+      },
+      "portfolio": "Saha servis mühendisliği ve teknik koordinasyon geçmişimle bu pozisyonun gereksinimlerini doğrudan karşılıyorum.",
+      "letter": ""
+    },
+    {
+      "id": "avrasyamed-medikal",
+      "title": "AVRASYAMED MEDİKAL TIBBİ CİH. VE ÜR. PAZ. SAN. VE DIŞ TİC. LTD. ŞTİ.",
+      "company": "Avrasyamed Medikal",
+      "source": "BiyomedikalIK",
+      "location": "Ankara",
+      "work_model": "Ofis",
+      "category": "Medikal Dış Ticaret ve Satış",
+      "posted_date": "2026-12-26",
+      "deadline": "",
+      "score": 75,
+      "service": false,
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMGpzbG54OWNpOC00MlFpN3ZOWWxBak5wLXNyWkloZ2QzR05XLURYNXlONUVzOWhJNkJPVTZFczNUbFhxaXhqbWZwTEhRaEx5WlhZUVBZUzFEanBlajJJRldaQXZRN1Y4ckNNbHpqLU8xS05PRDYxQXRqNk12aURNaTdWNXhCNWZITHRJYWdMZDRHdFZQZG5jbkF6ZlpHa2dBOEptQzM2TVJINzdJRXIxR0wwek1LVEpic09rZV9uaFVPRzFMOG9OUHpld2NJVmt5N2dWeUtISFVXemdPdWxsSzNXR2tmNHNONnY0ZHJWX3NFLUxHMTJlVVJmU0lmSzRSb0ZWNg?oc=5",
+      "summary": [
+        "Tıbbi cihaz pazarlama ve dış ticaret operasyonları.",
+        "Uluslararası distribütörlük ve satış sonrası destek.",
+        "İngilizce teknik dokümantasyon ve yazışmalar."
+      ],
+      "have": [
+        "İngilizce dil belgesi (C1)",
+        "Dış ticaret ve iş geliştirme tecrübesi",
+        "Medikal ürün bilgisi"
+      ],
+      "missing": [
+        "İhracat operasyonlarında özel gümrük bilgisi"
+      ],
+      "check": [
+        "Ankara ofis çalışmasına uygunluk"
+      ],
+      "company_intel": {
+        "reputation": "Orta",
+        "owners": "",
+        "hq": "Ankara",
+        "salary_estimate": "35000-45000 TRY"
+      },
+      "portfolio": "Uluslararası medikal firmalarla yürüttüğüm iş geliştirme ve dış ticaret süreçleri, bu pozisyonun gerektirdiği yabancı dil ve koordinasyon yetkinliklerini fazlasıyla karşılamaktadır.",
       "letter": ""
     },
     {
       "id": "ozel-medikal-tibbi-cihaz",
-      "title": "Medikal Ürün ve Satış Destek Uzmanı",
-      "company": "Özel Medikal Tıbbi Cihaz San. Ve Tic. Ltd. Şti.",
+      "title": "Özel Medikal Tıbbi Cihaz San. Ve Tic. Ltd. Şti. İş İlanları",
+      "company": "Özel Medikal",
       "source": "BiyomedikalIK",
-      "location": "",
+      "location": "Ankara",
       "work_model": "Ofis",
-      "category": "Ürün Uzmanlığı",
-      "posted_date": "2026-01-25",
+      "category": "Biyomedikal Mühendisliği",
+      "posted_date": "2026-12-26",
       "deadline": "",
-      "score": 59,
+      "score": 75,
       "service": false,
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbTBhRGxRZjYtNGZISkRuaU5fNWs1b0lQZGJZcFZjQkU5TUxJbXZoX1dzWkpWTDdSczZiVlZtNDk4WHkzUkhPNk5EWjRlUFJyX0c5TzZXZF83LUtmWFprSFE5R2dnOGRjQlRkN1dQTTJxX2wxdnJWM1oxZExiMnM3WnRKa0FpaWVWejBJRWFnblIzUUxKMENKQzlMM0pENkJLLWVJU25CendFWXJxM0Y0LXZBMnN5RDkwVkdVLQ?oc=5",
       "summary": [
-        "Tıbbi cihaz ve medikal sarf malzemelerin tanıtım ve pazarlama süreçleri.",
-        "Sağlık profesyonellerine yönelik ürün teknik bilgilendirmesi ve müşteri ilişkileri."
+        "Tıbbi cihazların teknik yönetimi ve hastane destek hizmetleri.",
+        "Arıza tespiti ve bakım planlaması.",
+        "Teknik raporlama ve envanter takibi."
       ],
       "have": [
-        "Biyomedikal Mühendisliği diploması",
-        "TİTCK KDE belgesi",
-        "Kurumsal temsil ve sunum becerisi",
-        "Yazılı ve sözlü İngilizce yetkinliği"
+        "Biyomedikal mühendisliği mezuniyeti",
+        "Teknik raporlama ve prototipleme becerisi",
+        "Python ve AutoCAD bilgisi"
       ],
       "missing": [
-        "Bölgesel bayi ağı yönetimi tecrübesi"
+        "Saha operasyonlarında uzun süreli şehir dışı seyahat toleransı"
       ],
       "check": [
-        "Görev tanımının ağırlıklı olarak ofis mi yoksa saha satışı mı olduğu",
-        "Faaliyet ili"
+        "Ankara lokasyonlu çalışma koşulları"
       ],
       "company_intel": {
-        "reputation": "Yerel ve bölgesel medikal tedarikçi",
+        "reputation": "Standart",
         "owners": "",
-        "hq": "",
-        "salary_estimate": ""
+        "hq": "Ankara",
+        "salary_estimate": "32000-42000 TRY"
       },
-      "portfolio": "",
+      "portfolio": "Biyomedikal mühendisliği eğitimim ve teknik yazılım geliştirme yetkinliklerimle tıbbi cihaz süreçlerinde katma değer sağlayabilirim.",
       "letter": ""
     },
     {
