@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 18:42 TRT",
+  "last_updated": "2026-12-29 17:40 TRT",
   "jobs": [
     {
       "id": "job-001",
@@ -55,41 +55,76 @@
     },
     {
       "id": "biyomedikal-muhendisi-sorumlu-mudur",
-      "title": "Biyomedikal Mühendisi - Sorumlu Müdür",
+      "title": "BİYOMEDİKAL MÜHENDİSİ - SORUMLU MÜDÜR",
       "company": "BiyomedikalIK",
       "source": "BiyomedikalIK",
       "location": "İzmir",
       "work_model": "Ofis",
       "category": "Biyomedikal Mühendisliği",
-      "posted_date": "2026-12-28",
+      "posted_date": "2026-12-05",
       "deadline": "",
       "score": 90,
       "service": false,
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVE8wZHFZb255WEdXSW1TMU1WeV9ZQ2c0OVJEWVBQd0xVdW4zVG5mT3hmVHNpa0tpOGpMOHQ4b2RlbmUxYXhVZ2pJcEJycHB6Z3BCVXpOclhRWDlzN0VlczEwZzEtT3c3Vld1T1JHTFhHdEM1ekZfWDdBTVNIa2EtXzh2WEw?oc=5",
       "summary": [
-        "Tıbbi cihaz yönetim süreçlerinin yürütülmesi ve sorumlu müdürlük görevleri.",
-        "Kalite ve yasal mevzuatlara uyum denetimleri.",
-        "Teknik operasyonların koordinasyonu."
+        "Sorumlu müdürlük ve biyomedikal mühendisliği görevlerini kapsar.",
+        "İzmir lokasyonunda tam zamanlı çalışma imkanı."
       ],
       "have": [
-        "İzmir Demokrasi Üniversitesi Biyomedikal Mühendisliği",
-        "TCESİS / TİTCK STE ve KDE yeterlilik belgeleri",
-        "TMMOB EMO üyesi"
+        "Biyomedikal Mühendisliği diploması",
+        "TİTCK yeterlilik belgeleri",
+        "Saha deneyimi"
       ],
       "missing": [
-        "İdari yönetim deneyimi süresi"
+        "Sorumlu müdürlük deneyimi süresi"
       ],
       "check": [
-        "Sorumlu müdürlük belgesi kapsamı doğrulanmalı."
+        "İş tanımının kapsamı doğrulanmalı"
       ],
       "company_intel": {
-        "reputation": "İyi",
+        "reputation": "",
         "owners": "",
-        "hq": "Türkiye",
-        "salary_estimate": "35000-50000 TL"
+        "hq": "İzmir",
+        "salary_estimate": ""
       },
-      "portfolio": "Tıbbi cihaz koordinasyon süreçleri ve kalite belgelendirme yönetimi.",
-      "letter": "Saygıdeğer İşe Alım Yöneticisi,\n\nİzmir Demokrasi Üniversitesi Biyomedikal Mühendisliği mezunu ve TMMOB EMO üyesi bir mühendis olarak, kurumunuzun Biyomedikal Mühendisi - Sorumlu Müdür pozisyonu için güçlü bir aday olduğuma inanıyorum. Lisans eğitimim ve TCESİS/TİTCK STE ve KDE yeterlilik belgelerim sayesinde yasal mevzuatlara ve kalite standartlarına tam hakimiyet sağlıyorum.\n\nKariyerim boyunca tıbbi cihazların bakım, onarım ve kalibrasyon koordinasyonunu yürüttüm; saha servis mühendisliği ve iş geliştirme rollerimde uluslararası ilişkilerden teknik operasyonlara kadar geniş bir yelpazede sorumluluk üstlendim. Python tabanlı karar destek yazılımları geliştirme ve teknik raporlama becerilerim, süreç optimizasyonunda bana hız kazandırmaktadır.\n\nİzmir lokasyonundaki bu rol için gerekli teknik altyapıya ve yetkinliklere sahip olarak ekibinize değer katmaya ve operasyonel kaliteyi artırmaya hazırım. Başvurumun incelenmesini rica eder, iyi çalışmalar dilerim.\n\nSaygılarımla,\nOrhun Özgür"
+      "portfolio": "Biyomedikal mühendisliği ve mevzuat uyum süreçlerinde yetkinlik.",
+      "letter": "Sayın İlgili, İzmir Demokrasi Üniversitesi Biyomedikal Mühendisliği mezunuyum. Disera A.Ş. bünyesinde saha servis mühendisi olarak edindiğim teknik tecrübe ve TİTCK/TCESİS mevzuatlarına olan hakimiyetimle, kurumunuzun sorumluluklarını başarıyla üstlenebilecek yetkinliğe sahibim. Hasvet A.Ş. dönemimde yürüttüğüm uluslararası ilişkiler ve operasyonel koordinasyon süreçleri, mühendislik vizyonumu yönetimsel becerilerle birleştirmemi sağladı. Python tabanlı yazılım geliştirme ve 3B modelleme yeteneklerimle, teknik süreçlerin dijitalleşmesine ve verimliliğin artırılmasına katkıda bulunabilirim. C1 seviyesinde İngilizce ve temel Japonca bilgimle, global standartlardaki cihazların yönetimi ve teknik dokümantasyon süreçlerinde aktif rol alabilirim. İzmir’de ikamet ediyor olmam, operasyonel süreçlere hızlı adaptasyonumu kolaylaştıracaktır. Profesyonel disiplinim ve çözüm odaklı yaklaşımımla ekibinize değer katmayı hedefliyorum. Başvurumu değerlendirmenizden memnuniyet duyarım."
+    },
+    {
+      "id": "biyomedikal-muhendisi-ve-tekniker",
+      "title": "Biyomedikal Mühendisi ve Biyomedikal Teknikeri",
+      "company": "BiyomedikalIK",
+      "source": "BiyomedikalIK",
+      "location": "Türkiye",
+      "work_model": "Hibrit",
+      "category": "Biyomedikal Mühendisliği",
+      "posted_date": "2026-09-10",
+      "deadline": "",
+      "score": 85,
+      "service": false,
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWxDdllzZ1RRektkcnhsUVEyckoteFBBUUd1SmllOWc2RExxR0RYNERNS05adm1YSjBia1NfS1RWRzROakIzbUFqcFVmcnd6b1ItWTJ1ME1ObXE5M2xmbkxaWmNwazRQOFMwc1FSQjk2X2tSWTY2M2pQNkZjT25RVkFreHEzNGZoTTRleDZySVBzd0U?oc=5",
+      "summary": [
+        "Biyomedikal mühendisi ve teknikeri pozisyonları için alım.",
+        "Genel biyomedikal süreç yönetimi."
+      ],
+      "have": [
+        "Biyomedikal Mühendisliği diploması",
+        "Teknik bakım ve onarım tecrübesi"
+      ],
+      "missing": [
+        "Şehir bilgisi"
+      ],
+      "check": [
+        "Lokasyonun İzmir/Antalya/Ankara olup olmadığı"
+      ],
+      "company_intel": {
+        "reputation": "",
+        "owners": "",
+        "hq": "",
+        "salary_estimate": ""
+      },
+      "portfolio": "Medikal cihazların yaşam döngüsü yönetimi.",
+      "letter": "Sayın İlgili, Biyomedikal Mühendisliği mezunu olarak, tıbbi cihazların bakım, onarım ve kalibrasyon süreçlerinde kapsamlı bir saha deneyimine sahibim. Disera A.Ş. ve Hasvet A.Ş. gibi sektörün öncü firmalarında edindiğim tecrübelerle, cihazların operasyonel sürekliliğini sağlama konusunda uzmanlaştım. Python ve MATLAB kullanarak geliştirdiğim karar destek yazılımları, teknik süreçlerin optimize edilmesinde önemli rol oynamıştır. Ayrıca, TİTCK ve TCESİS mevzuatlarına olan hakimiyetim, kalite standartlarına uyum konusunda güvence sağlamaktadır. Uluslararası markalarla yürüttüğüm iş geliştirme ve satış sonrası koordinasyon süreçleri, teknik bilgimi ticari bir bakış açısıyla harmanlamamı mümkün kıldı. İngilizce ve Japonca dillerindeki yetkinliğim, global teknoloji takibi ve teknik dokümantasyon süreçlerinde avantaj sağlamaktadır. Kurumunuzun hedefleri doğrultusunda, teknik yetkinliklerimi ve çözüm odaklı çalışma disiplinimi paylaşmak için sabırsızlanıyorum. Başvurumu dikkate aldığınız için teşekkür ederim."
     },
     {
       "id": "delta-trade-saglik-is-ilanlari",
@@ -201,72 +236,40 @@
       "letter": "Sayın İşe Alım Yöneticisi,\n\nAnkara ve İzmir bölgelerinde sahip olduğum medikal sektör tecrübesi ve biyomedikal mühendisliği altyapım ile Akel Tıbbi Cihaz A.Ş. ekibine katılarak önemli katkılar sunabileceğime inanıyorum. Tıbbi cihazların bakım, onarım süreçleri ve klinik destek faaliyetlerindeki pratik birikimim, müşteri memnuniyetini en üst düzeye çıkarmamı sağlamaktadır.\n\nAnalitik düşünce yapım, Python tabanlı süreç optimizasyonu becerilerim ve güçlü iletişim yeteneğimle şirketinizin bölgedeki operasyonlarını güçlendirmeyi hedefliyorum.\n\nUygun gördüğünüz takdirde detayları görüşmek isterim.\n\nSaygıyma,\nOrhun Özgür"
     },
     {
-      "id": "biyomedikal-muhendisi-ve-teknikeri",
-      "title": "Biyomedikal Mühendisi ve Biyomedikal Teknikeri",
-      "company": "BiyomedikalIK",
-      "source": "BiyomedikalIK",
-      "location": "İzmir",
-      "work_model": "Ofis",
-      "category": "Biyomedikal Mühendisliği",
-      "posted_date": "2026-12-28",
-      "deadline": "",
-      "score": 80,
-      "service": false,
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWxDdllzZ1RRektkcnhsUVEyckoteFBBUUd1SmllOWc2RExxR0RYNERNS05adm1YSjBia1NfS1RWRzROakIzbUFqcFVmcnd6b1ItWTJ1ME1ObXE5M2xmbkxaWmNwazRQOFMwc1FSQjk2X2tSWTY2M2pQNkZjT25RVkFreHEzNGZoTTRleDZySVBzd0U?oc=5",
-      "summary": [
-        "Hastane ve kliniklerde biyomedikal cihazların yönetimi.",
-        "Bakım, onarım ve envanter takibi."
-      ],
-      "have": [
-        "İzmir Demokrasi Üniversitesi Biyomedikal Mühendisliği",
-        "Disera A.Ş. Saha Servis Mühendisliği deneyimi"
-      ],
-      "missing": [],
-      "check": [
-        "Çalışılacak kurumun hastane veya bayi yapısı netleştirilmeli."
-      ],
-      "company_intel": {
-        "reputation": "İyi",
-        "owners": "",
-        "hq": "İzmir",
-        "salary_estimate": "35000-45000 TL"
-      },
-      "portfolio": "Tıbbi cihaz bakım, onarım ve laboratuvar analizörleri envanter yönetimi.",
-      "letter": ""
-    },
-    {
       "id": "biyomedikal-sorumlusu",
-      "title": "Biyomedikal Sorumlusu İş İlanları",
+      "title": "Biyomedikal Sorumlusu",
       "company": "BiyomedikalIK",
       "source": "BiyomedikalIK",
-      "location": "İzmir",
+      "location": "Türkiye",
       "work_model": "Ofis",
       "category": "Biyomedikal Mühendisliği",
-      "posted_date": "2026-12-28",
+      "posted_date": "2026-02-19",
       "deadline": "",
       "score": 80,
       "service": false,
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EcF9SeUdRbGE1X01SQVQzYXVsTlIwYnhoZ2FtaU9FanVzWVN0SW9GUGZoRlZVRk44OWhLX3dGTEktY0FyQ1h1SGxwNThTU1lFMTJoZUVYNUE?oc=5",
       "summary": [
-        "Sağlık tesislerinde biyomedikal birimlerin operasyonel yönetimi.",
-        "Cihaz envanter ve kalite kontrol süreçlerinin denetlenmesi."
+        "Biyomedikal cihazların sorumluluğu ve yönetimi.",
+        "Envanter ve bakım planlama süreçleri."
       ],
       "have": [
-        "Biyomedikal mühendisliği lisans diploması",
-        "Medicana Hastanesi staj ve saha tecrübesi"
+        "Biyomedikal Mühendisliği diploması",
+        "Saha servis deneyimi"
       ],
-      "missing": [],
+      "missing": [
+        "Şehir bilgisi"
+      ],
       "check": [
-        "İzmir içi lokasyon detayı alınmalı."
+        "Lokasyonun İzmir/Antalya/Ankara olup olmadığı"
       ],
       "company_intel": {
-        "reputation": "İyi",
+        "reputation": "",
         "owners": "",
-        "hq": "Türkiye",
-        "salary_estimate": "35000-50000 TL"
+        "hq": "",
+        "salary_estimate": ""
       },
-      "portfolio": "Hastane biyomedikal birim yönetimi ve cihaz kalibrasyon koordinasyonu.",
-      "letter": ""
+      "portfolio": "Tıbbi cihaz envanter yönetimi ve bakım koordinasyonu.",
+      "letter": "Sayın İlgili, Biyomedikal Mühendisliği alanındaki akademik birikimimi, saha servis ve iş geliştirme süreçlerindeki profesyonel deneyimlerimle birleştirerek kurumunuza değer katmak istiyorum. Disera A.Ş.'deki saha servis mühendisliği görevim sırasında, laboratuvar cihazlarının bakım ve onarım süreçlerini başarıyla yönettim. Hasvet A.Ş. bünyesinde ise uluslararası markalarla yürüttüğüm koordinasyon ve satış sonrası destek süreçleri, teknik ve idari becerilerimi geliştirmemi sağladı. Python tabanlı yazılım geliştirme yeteneğimle, biyomedikal süreçlerin dijitalleşmesine ve verimlilik artışına katkı sağlayabilirim. TİTCK ve TCESİS mevzuatlarına olan uyumum, kalite süreçlerinde güvenilir bir çalışma ortamı sunmaktadır. İngilizce ve Japonca dillerindeki yetkinliğim, global teknoloji takibi ve teknik dokümantasyon süreçlerinde aktif rol almamı kolaylaştırmaktadır. Profesyonel disiplinim ve çözüm odaklı yaklaşımımla, kurumunuzun biyomedikal sorumluluklarını üstlenmeye hazırım. Başvurumu değerlendirmenizden memnuniyet duyarım."
     },
     {
       "id": "skopi-medikal-is-ilanlari",
